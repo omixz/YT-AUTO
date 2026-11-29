@@ -4115,5 +4115,43 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "VMAWr5VHTVU",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Glowing Blue Powder Sparked a Nuclear Nightmare",
+    "topic": "The Ticking Time Bomb of Cobalt-60: How a Stolen Hospital Machine Accidentally Poisoned an Entire Brazilian City",
+    "published_at": "2026-11-29",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 205.5,
+        "audio_seconds": 455.2
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 51,
+        "fallback_scenes": 0,
+        "seconds": 302.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE GLOWING BLUE POWDER"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)",
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "An abandoned cancer clinic left behind a silent, glowing machine of death that would poison an entire city. In September 1987, two scavengers broke into the ruined concrete shell of the Institute Goiano de Radioterapia in Brazil. They were looking for scrap metal to sell, completely unaware of the heavy, lethal object left inside the abandoned bunker. They stumbled upon a massive, heavy rotating head from a radiotherapy unit containing a highly radioactive capsule. Thinking it was valuable scrap, they decided to load the heavy lead-shielded casing onto a wheelbarrow and haul it away."
   }
 ]
