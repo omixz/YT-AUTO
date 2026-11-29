@@ -112,5 +112,11 @@
     "hook": "Your PC is too fast for Star Wars: Battlefront II.",
     "at": "20261128-0257",
     "buffer_post": "6b0a430670e80ae8f1c88dea"
+  },
+  {
+    "id": "bioshock-2007",
+    "hook": "Your PC is too fast for BioShock (2007).",
+    "at": "20261129-0134",
+    "buffer_post": "6b0b81411a50ad4050834f88"
   }
 ]
