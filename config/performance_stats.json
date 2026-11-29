@@ -246,9 +246,9 @@
     "repaired_private_zeros": 2
   },
   "world_wars:longform": {
-    "samples": 9,
-    "total_score": 110.3,
-    "avg_score": 12.255555555555555,
+    "samples": 10,
+    "total_score": 144.8,
+    "avg_score": 14.48,
     "history": [
       {
         "date": "2026-11-14",
@@ -257,14 +257,18 @@
       {
         "date": "2026-11-23",
         "score": 24.7
+      },
+      {
+        "date": "2026-11-29",
+        "score": 34.5
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 24.7
+        "avg_score": 29.6
       },
       "30d": {
-        "avg_score": 21.15
+        "avg_score": 25.599999999999998
       }
     },
     "repaired_private_zeros": 2
@@ -376,9 +380,9 @@
     }
   },
   "world_wars:shorts": {
-    "samples": 7,
-    "total_score": 564.4999999999999,
-    "avg_score": 80.64285714285712,
+    "samples": 8,
+    "total_score": 579.1999999999999,
+    "avg_score": 72.39999999999999,
     "history": [
       {
         "date": "2026-10-30",
@@ -407,14 +411,18 @@
       {
         "date": "2026-11-28",
         "score": 0.4
+      },
+      {
+        "date": "2026-11-29",
+        "score": 14.7
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 0.4
+        "avg_score": 7.55
       },
       "30d": {
-        "avg_score": 80.64285714285712
+        "avg_score": 72.39999999999999
       }
     }
   },
