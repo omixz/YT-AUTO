@@ -427,9 +427,9 @@
     }
   },
   "mythology:shorts": {
-    "samples": 2,
-    "total_score": 318.9,
-    "avg_score": 159.45,
+    "samples": 3,
+    "total_score": 319.29999999999995,
+    "avg_score": 106.43333333333332,
     "history": [
       {
         "date": "2026-10-31",
@@ -438,14 +438,18 @@
       {
         "date": "2026-11-01",
         "score": 316.5
+      },
+      {
+        "date": "2026-11-30",
+        "score": 0.4
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 159.45
+        "avg_score": 0.4
       },
       "30d": {
-        "avg_score": 159.45
+        "avg_score": 106.43333333333332
       }
     }
   },

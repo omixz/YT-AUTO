@@ -2774,5 +2774,25 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "ud7JkN10qi8",
+    "published_at": "2026-11-23",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Roman Legions That Marched Into a Trap and Disappeared Forever",
+    "stats": {
+      "views": 4,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 4
+      }
+    }
   }
 ]

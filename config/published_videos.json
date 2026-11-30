@@ -3728,7 +3728,7 @@
     "title": "The Roman Legions That Marched Into a Trap and Disappeared Forever",
     "topic": "The Ghost Army of the Teutoburg Forest: How three Roman legions marched into a swampy German trap in a torrential downpour, resulting in a three-day massacre that shattered Rome's expansion forever",
     "published_at": "2026-11-23",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -3753,7 +3753,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 4,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "1Gjz77wnNWo",
