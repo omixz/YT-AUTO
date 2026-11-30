@@ -4153,5 +4153,39 @@
       ]
     },
     "seed": "An abandoned cancer clinic left behind a silent, glowing machine of death that would poison an entire city. In September 1987, two scavengers broke into the ruined concrete shell of the Institute Goiano de Radioterapia in Brazil. They were looking for scrap metal to sell, completely unaware of the heavy, lethal object left inside the abandoned bunker. They stumbled upon a massive, heavy rotating head from a radiotherapy unit containing a highly radioactive capsule. Thinking it was valuable scrap, they decided to load the heavy lead-shielded casing onto a wheelbarrow and haul it away."
+  },
+  {
+    "video_id": "1-6kKd5Pl4Y",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Pacifist Spy Who Outsmarted the Gestapo in Paris",
+    "topic": "The clandestine night drop of SOE agent Noor Inayat Khan into Paris in June 1943, where the gentle, pacifist wireless operator held her post in a safe house while Gestapo footsteps echoed on the stairs, stubbornly transmitting vital resistance codes until the bitter end.",
+    "published_at": "2026-11-30",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 38.9,
+        "audio_seconds": 56.2
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 43.2,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE GENTLE SPY WHO DEFIED THE NAZIS"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
