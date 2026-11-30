@@ -118,5 +118,11 @@
     "hook": "Your PC is too fast for BioShock (2007).",
     "at": "20261129-0134",
     "buffer_post": "6b0b81411a50ad4050834f88"
+  },
+  {
+    "id": "pop-sot",
+    "hook": "Your PC is too fast for Prince of Persia.",
+    "at": "20261130-0210",
+    "buffer_post": "6b0cdb25fdca5b4894249c2e"
   }
 ]
