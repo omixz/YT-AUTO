@@ -4224,5 +4224,39 @@
       "hook_warnings": []
     },
     "seed": "A single failing exam score in Canton triggered the deadliest civil war in human history. But that failure wasn't just a personal tragedy. It opened the door to a delusion that would cost twenty million lives. In eighteen thirty-six, Hong Xiuquan failed his imperial examinations for the third consecutive time. The stress of utter failure shattered his mind, plunging him into a delirious fever dream that lasted days. In his hallucination, he ascended to a golden heavenly palace where a majestic old man with a golden beard gave him a sword."
+  },
+  {
+    "video_id": "_lTvFcSzGsM",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Assyrian King Who Burned His Entire Palace and Empire to Ash",
+    "topic": "The Self-Immolation of Sardanapalus: The decadent Assyrian king who, when trapped in his burning palace by rebels, built a massive pyre of gold and concubines and burned his entire empire to ash around himself",
+    "published_at": "2026-12-01",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 20.4,
+        "audio_seconds": 51.4
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 36.6,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "BURNED THE EMPIRE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
