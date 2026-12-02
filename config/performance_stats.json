@@ -39,69 +39,45 @@
     "repaired_private_zeros": 1
   },
   "dark_history:longform": {
-    "samples": 8,
-    "total_score": 141.5,
-    "avg_score": 17.6875,
+    "samples": 9,
+    "total_score": 153.9,
+    "avg_score": 17.1,
     "history": [
       {
         "date": "2026-11-28",
         "score": 0.1
+      },
+      {
+        "date": "2026-12-02",
+        "score": 12.4
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 0.1
+        "avg_score": 6.25
       },
       "30d": {
-        "avg_score": 0.1
+        "avg_score": 6.25
       }
     },
     "repaired_private_zeros": 1
   },
   "ancient_civilizations:longform": {
-    "samples": 8,
-    "total_score": 94.30000000000001,
-    "avg_score": 11.787500000000001,
+    "samples": 9,
+    "total_score": 110.60000000000001,
+    "avg_score": 12.28888888888889,
     "history": [
       {
-        "date": "2026-10-08",
-        "score": 12.5
-      },
-      {
-        "date": "2026-10-08",
-        "score": 0.6000000000000001
-      },
-      {
-        "date": "2026-10-08",
-        "score": 2.7
-      },
-      {
-        "date": "2026-10-08",
-        "score": 8.4
-      },
-      {
-        "date": "2026-10-08",
-        "score": 0.1
-      },
-      {
-        "date": "2026-10-08",
-        "score": 10.1
-      },
-      {
-        "date": "2026-10-08",
-        "score": 12.5
-      },
-      {
-        "date": "2026-10-08",
-        "score": 47.4
+        "date": "2026-12-02",
+        "score": 16.3
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 11.787500000000001
+        "avg_score": 16.3
       },
       "30d": {
-        "avg_score": 11.787500000000001
+        "avg_score": 16.3
       }
     }
   },
@@ -380,18 +356,10 @@
     }
   },
   "world_wars:shorts": {
-    "samples": 8,
-    "total_score": 579.1999999999999,
-    "avg_score": 72.39999999999999,
+    "samples": 9,
+    "total_score": 582.0999999999999,
+    "avg_score": 64.67777777777776,
     "history": [
-      {
-        "date": "2026-10-30",
-        "score": 179.0
-      },
-      {
-        "date": "2026-11-01",
-        "score": 333.3
-      },
       {
         "date": "2026-11-05",
         "score": 2.9
@@ -415,14 +383,18 @@
       {
         "date": "2026-11-29",
         "score": 14.7
+      },
+      {
+        "date": "2026-12-02",
+        "score": 2.9
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 7.55
+        "avg_score": 6.0
       },
       "30d": {
-        "avg_score": 72.39999999999999
+        "avg_score": 9.971428571428572
       }
     }
   },

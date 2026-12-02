@@ -1,19 +1,19 @@
 {
-  "videos": 90,
+  "videos": 93,
   "overall": {
-    "avg_views": 48.8,
-    "avg_view_pct": 34.3
+    "avg_views": 47.4,
+    "avg_view_pct": 34.5
   },
   "by_niche": {
     "ancient_civilizations": {
-      "avg_views": 7.4,
-      "avg_view_pct": 18.7,
-      "videos": 5
+      "avg_views": 6.7,
+      "avg_view_pct": 21.4,
+      "videos": 6
     },
     "dark_history": {
-      "avg_views": 23.2,
-      "avg_view_pct": 29.2,
-      "videos": 9
+      "avg_views": 21.3,
+      "avg_view_pct": 28.8,
+      "videos": 10
     },
     "modern_history": {
       "avg_views": 8.2,
@@ -36,21 +36,21 @@
       "videos": 42
     },
     "world_wars": {
-      "avg_views": 165.5,
-      "avg_view_pct": 31.1,
-      "videos": 14
+      "avg_views": 155.1,
+      "avg_view_pct": 32.9,
+      "videos": 15
     }
   },
   "by_format": {
     "longform": {
-      "avg_views": 7.3,
-      "avg_view_pct": 14.5,
-      "videos": 50
+      "avg_views": 7.2,
+      "avg_view_pct": 15.1,
+      "videos": 52
     },
     "shorts": {
-      "avg_views": 90.1,
+      "avg_views": 87.9,
       "avg_view_pct": 59.5,
-      "videos": 36
+      "videos": 37
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,16 +65,16 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 65.8,
+      "avg_views": 63.1,
       "avg_view_pct": 39.8,
-      "videos": 64
+      "videos": 67
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 47.4,
-      "avg_view_pct": 38.2,
-      "videos": 55
+      "avg_views": 45.2,
+      "avg_view_pct": 38.3,
+      "videos": 58
     },
     "year": {
       "avg_views": 51.0,
@@ -89,16 +89,16 @@
       "videos": 2
     },
     "statement": {
-      "avg_views": 48.4,
-      "avg_view_pct": 34.0,
-      "videos": 88
+      "avg_views": 47.0,
+      "avg_view_pct": 34.2,
+      "videos": 91
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 58.8,
+      "avg_views": 56.4,
       "avg_view_pct": 39.8,
-      "videos": 63
+      "videos": 66
     },
     "<=50": {
       "avg_views": 25.8,

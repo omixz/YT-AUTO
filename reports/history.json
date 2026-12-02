@@ -2794,5 +2794,69 @@
         "SHORTS": 4
       }
     }
+  },
+  {
+    "video_id": "1Gjz77wnNWo",
+    "published_at": "2026-11-24",
+    "niche": "ancient_civilizations",
+    "format": "longform",
+    "title": "The Desperate Hedeby Slave Who Stole Thor's Sacred Goat",
+    "stats": {
+      "views": 3,
+      "minutes_watched": 8.0,
+      "avg_view_duration_s": 177.0,
+      "avg_view_percentage": 35.08,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 3
+      }
+    }
+  },
+  {
+    "video_id": "GvnB5BH0w-c",
+    "published_at": "2026-11-24",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Radar Operator Who Almost Missed Rudolf Hess's Secret Flight",
+    "stats": {
+      "views": 9,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 23.0,
+      "avg_view_percentage": 59.35,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 5,
+        "YT_SEARCH": 4,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "Tg7GgWcEM8g",
+    "published_at": "2026-11-25",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "The Munich Doctor Who Drank Typhoid and Killed Five Researchers",
+    "stats": {
+      "views": 4,
+      "minutes_watched": 6.0,
+      "avg_view_duration_s": 128.0,
+      "avg_view_percentage": 25.28,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 3,
+        "YT_SEARCH": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]

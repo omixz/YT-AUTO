@@ -3764,7 +3764,7 @@
     "title": "The Desperate Hedeby Slave Who Stole Thor's Sacred Goat",
     "topic": "The desperate morning of a Viking '\u00der\u00e6ll' (slave) in Hedeby who discovered his master's silver hoard was missing just as the local Thing (assembly) convened, forcing him to steal a sacred temple goat as a replacement sacrifice to escape being buried alive.",
     "published_at": "2026-11-24",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -3793,7 +3793,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "The heavy wooden lid of the silver chest slammed open to reveal nothing but cold, empty air. Leif stared at the barren floorboards where three hundred weighed silver arm rings had rested just hours before. But that was only the beginning of his nightmare. This was not just any theft in the bustling trading port of Hedeby. It was the entire seasonal tribute belonging to Jarl Thorkell. Thorkell was a notoriously brutal master known across the Jutland peninsula for his merciless punishments. And in ninth century Viking society, the penalty for a thrall losing his owner's wealth was absolute."
+    "seed": "The heavy wooden lid of the silver chest slammed open to reveal nothing but cold, empty air. Leif stared at the barren floorboards where three hundred weighed silver arm rings had rested just hours before. But that was only the beginning of his nightmare. This was not just any theft in the bustling trading port of Hedeby. It was the entire seasonal tribute belonging to Jarl Thorkell. Thorkell was a notoriously brutal master known across the Jutland peninsula for his merciless punishments. And in ninth century Viking society, the penalty for a thrall losing his owner's wealth was absolute.",
+    "views": 3,
+    "avg_view_pct": 35.1
   },
   {
     "video_id": "GvnB5BH0w-c",
@@ -3802,7 +3804,7 @@
     "title": "The Radar Operator Who Almost Missed Rudolf Hess's Secret Flight",
     "topic": "How a lone British radar operator on the cliffs of Dover ignored a phantom blip on his glowing cathode-ray tube on the morning of May 10, 1941, nearly missing Rudolf Hess\u2019s unauthorized Messerschmitt crash-landing in Scotland.",
     "published_at": "2026-11-24",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -3827,7 +3829,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 9,
+    "avg_view_pct": 59.4
   },
   {
     "video_id": "Tg7GgWcEM8g",
@@ -3836,7 +3840,7 @@
     "title": "The Munich Doctor Who Drank Typhoid and Killed Five Researchers",
     "topic": "The Doctor Who Swallowed Live Typhoid Bacteria to Prove His Point: The 1892 Munich Laboratory Stunt That Killed Five Researchers and Sparked an International Epidemic Panic",
     "published_at": "2026-11-25",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -3864,7 +3868,9 @@
         "first sentence is 19 words (aim for 14 or fewer)"
       ]
     },
-    "seed": "Five scientists drank a glass of live, deadly typhoid bacteria in 1892 Munich, and the catastrophic aftermath was terrifying. But that is only the beginning of a much stranger story about professional ego and lethal laboratory hubris. The Munich hygiene conference of 1892 was supposed to be a triumph of modern medical science, drawing minds from across Europe. Instead, it quickly became the stage for one of the most reckless biological experiments in human history. Renowned Bavarian bacteriologist Max von Pettenkofer firmly rejected Robert Koch\u2019s revolutionary new theory about disease."
+    "seed": "Five scientists drank a glass of live, deadly typhoid bacteria in 1892 Munich, and the catastrophic aftermath was terrifying. But that is only the beginning of a much stranger story about professional ego and lethal laboratory hubris. The Munich hygiene conference of 1892 was supposed to be a triumph of modern medical science, drawing minds from across Europe. Instead, it quickly became the stage for one of the most reckless biological experiments in human history. Renowned Bavarian bacteriologist Max von Pettenkofer firmly rejected Robert Koch\u2019s revolutionary new theory about disease.",
+    "views": 4,
+    "avg_view_pct": 25.3
   },
   {
     "video_id": "CVc2OysddGc",
