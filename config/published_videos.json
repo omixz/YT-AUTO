@@ -4264,5 +4264,43 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "Zvn0Mbe0GBU",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Talking 1817 Spirit Tormented a Tennessee Family",
+    "topic": "The Bell Witch Poltergeist of 1817: The Tennessee Family Tormented by a Talking Spirit That Predicted Death and Visited Abraham Lincoln",
+    "published_at": "2026-12-02",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 331.9,
+        "audio_seconds": 582.9
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 69,
+        "fallback_scenes": 0,
+        "seconds": 409.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE TALKING SPIRIT THAT DEFEATED ANDREW JACKSON"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "hook opens with throat-clearing instead of the event itself",
+        "first sentence is 22 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "In 1817, a Tennessee family was brutally terrorized by a talking spirit that predicted deaths and even visited a young Abraham Lincoln. And the reason why will change how you see American folklore forever, especially once you realize it was witnessed by hundreds of people. But that is only the beginning of a terrifying four-year nightmare that baffled early American statesmen and frontiersmen alike. And what happened next was even stranger, involving physical attacks that left entire communities paralyzed with fear. To understand the sheer terror, we have to travel back to the rural farmlands of Robertson County, Tennessee."
   }
 ]
