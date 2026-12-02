@@ -130,5 +130,11 @@
     "hook": "Your PC is too fast for Mirror's Edge.",
     "at": "20261201-0933",
     "buffer_post": "6b0e947829cd78e84c5a8a1c"
+  },
+  {
+    "id": "cod2",
+    "hook": "Your PC is too fast for Call of Duty 2.",
+    "at": "20261202-1624",
+    "buffer_post": "6b10463fd498b763a2a45949"
   }
 ]
