@@ -136,5 +136,11 @@
     "hook": "Your PC is too fast for Call of Duty 2.",
     "at": "20261202-1624",
     "buffer_post": "6b10463fd498b763a2a45949"
+  },
+  {
+    "id": "max-payne",
+    "hook": "Max Payne is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261203-2043",
+    "buffer_post": "6b11d4664626a6e3999ac6c1"
   }
 ]
