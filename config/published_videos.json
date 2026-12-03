@@ -4379,5 +4379,41 @@
       ]
     },
     "seed": "Eighty million trees fell outward in a giant ring, yet not a single impact crater was left behind. On the morning of June 30, 1908, a deafening blast tore through the skies of Siberia. But that was only the beginning of a riddle that would baffle science for decades. The shockwave circled the globe twice, registering on barometers as far away as London and Washington. Yet scientists did not investigate for nearly two decades. Political turmoil, revolution, and world war completely paralyzed the Tsarist regime, leaving the explosion buried in dusty archive files. Leonid Kulik led the first expedition into the desolate Siberian swamp in 1927, determined to solve the planetary mystery."
+  },
+  {
+    "video_id": "7ii2eNr4zTQ",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Bizarre Trial of a Dead Pope in 897 AD",
+    "topic": "The Bloody Trial of the Dead Pope: How Stephen VI dug up his predecessor's rotting corpse, propped it in a courtroom chair, and put a dead man on trial before mutilating his body and throwing it into the Tiber",
+    "published_at": "2026-12-03",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 17.7,
+        "audio_seconds": 39.0
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 22.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "PUT A CORPSE ON TRIAL"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "hook opens with throat-clearing instead of the event itself"
+      ]
+    }
   }
 ]
