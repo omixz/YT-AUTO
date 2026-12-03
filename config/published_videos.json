@@ -4341,5 +4341,43 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "sGg0tNGQhXU",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why Did 80 Million Trees Fall Without an Impact Crater?",
+    "topic": "The 1908 Tunguska Event: The Mysterious Sky Explosion That Flattened 80 Million Trees Without Leaving a Crater",
+    "published_at": "2026-12-03",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 148.2,
+        "audio_seconds": 473.2
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 49,
+        "fallback_scenes": 0,
+        "seconds": 278.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "80 MILLION TREES GONE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)",
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "Eighty million trees fell outward in a giant ring, yet not a single impact crater was left behind. On the morning of June 30, 1908, a deafening blast tore through the skies of Siberia. But that was only the beginning of a riddle that would baffle science for decades. The shockwave circled the globe twice, registering on barometers as far away as London and Washington. Yet scientists did not investigate for nearly two decades. Political turmoil, revolution, and world war completely paralyzed the Tsarist regime, leaving the explosion buried in dusty archive files. Leonid Kulik led the first expedition into the desolate Siberian swamp in 1927, determined to solve the planetary mystery."
   }
 ]
