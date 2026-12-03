@@ -2858,5 +2858,47 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "CVc2OysddGc",
+    "published_at": "2026-11-26",
+    "niche": "modern_history",
+    "format": "shorts",
+    "title": "The Double Agent Who Tried to Stop the 1973 Yom Kippur War",
+    "stats": {
+      "views": 7,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 24.0,
+      "avg_view_percentage": 54.120000000000005,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 6,
+        "SHORTS": 1
+      }
+    }
+  },
+  {
+    "video_id": "BSvqfre8TSg",
+    "published_at": "2026-11-26",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "The Kentucky Cabin Surgery That Shocked Medical History in 1822",
+    "stats": {
+      "views": 2,
+      "minutes_watched": 16.0,
+      "avg_view_duration_s": 490.0,
+      "avg_view_percentage": 90.87,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 1,
+        "RELATED_VIDEO": 1
+      }
+    }
   }
 ]
