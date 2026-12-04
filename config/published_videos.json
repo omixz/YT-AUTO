@@ -4415,5 +4415,39 @@
         "hook opens with throat-clearing instead of the event itself"
       ]
     }
+  },
+  {
+    "video_id": "llqwyVNBaqc",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Ancient Greeks Feared the Oracle of Trophonius",
+    "topic": "The Terrifying Oracle of Trophonius: The agonizing underground ritual where ancient Greeks crawled backward into a dark, suffocating cave to have their minds permanently broken by terrifying visions of the future",
+    "published_at": "2026-12-04",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 30.3,
+        "audio_seconds": 41.0
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 40.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "CRAWLED BACKWARD INTO HELL"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
