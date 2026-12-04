@@ -2900,5 +2900,46 @@
         "RELATED_VIDEO": 1
       }
     }
+  },
+  {
+    "video_id": "xmbMpaDCiuo",
+    "published_at": "2026-11-27",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "Why the USS Stewart Was Sunk Twice in World War Two",
+    "stats": {
+      "views": 19,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 19.0,
+      "avg_view_percentage": 45.75,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 16,
+        "YT_SEARCH": 3
+      }
+    }
+  },
+  {
+    "video_id": "ADQWYLV96co",
+    "published_at": "2026-11-27",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why the USS Monitor Crew Barely Survived Their Own Ship",
+    "stats": {
+      "views": 3,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 3
+      }
+    }
   }
 ]

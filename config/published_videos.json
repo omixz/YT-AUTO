@@ -3957,7 +3957,7 @@
     "title": "Why the USS Stewart Was Sunk Twice in World War Two",
     "topic": "The forgotten midnight mutiny of the USS Stewart in December 1941, where a lone, half-repaired American destroyer trapped in dry dock at Surabaya chose to scuttle rather than surrender, only to be salvaged, refitted with Japanese anti-aircraft guns, and sent back into battle as Patrol Boat No. 102 to unwittingly fight its former crew across the Java Sea.",
     "published_at": "2026-11-27",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -3984,7 +3984,9 @@
       "hook_warnings": [
         "first sentence is 22 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 19,
+    "avg_view_pct": 45.8
   },
   {
     "video_id": "ADQWYLV96co",
@@ -3993,7 +3995,7 @@
     "title": "Why the USS Monitor Crew Barely Survived Their Own Ship",
     "topic": "The Ghost Ship of the Ironclads: The Terrifying 12-Hour Battle Where Sailors Suffocated in Iron Cans",
     "published_at": "2026-11-27",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4021,7 +4023,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "Iron walls didn't protect them. They became a sealed metal tomb trapping every breath they took. And that is only part of the nightmare, because the men inside weren't just fighting an enemy fleet. On March 9, 1862, two iron monstrosities clashed at Hampton Roads in a duel that changed naval warfare forever. Yet beneath the roaring cannon fire, a terrifying silent killer was hunting the crew inside the Union vessel. And that killer wasn't Confederate gunpowder. It was the very air the sailors were breathing."
+    "seed": "Iron walls didn't protect them. They became a sealed metal tomb trapping every breath they took. And that is only part of the nightmare, because the men inside weren't just fighting an enemy fleet. On March 9, 1862, two iron monstrosities clashed at Hampton Roads in a duel that changed naval warfare forever. Yet beneath the roaring cannon fire, a terrifying silent killer was hunting the crew inside the Union vessel. And that killer wasn't Confederate gunpowder. It was the very air the sailors were breathing.",
+    "views": 3,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "tQskoP3SSKk",
