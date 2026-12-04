@@ -4453,5 +4453,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "7Xzli9IHZv0",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Desperate Dog Sled Relay Saved Frozen Nome in 1925",
+    "topic": "The 1925 Serum Run to Nome: The Desperate Dog Sled Relay Across Alaskan Blizzards to Stop a Deadly Diphtheria Epidemic",
+    "published_at": "2026-12-04",
+    "scored": false,
+    "privacy_status": "private",
+    "passed_quality_gate": false,
+    "quality_gate_reasons": [
+      "only 895 words of narration, well under this 600s video's own target of ~1550 words (expected at least 930) - the model undershot the requested length rather than a hard generation failure"
+    ],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 216.9,
+        "audio_seconds": 376.6
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 57,
+        "fallback_scenes": 0,
+        "seconds": 312.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE REAL HERO?"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    },
+    "seed": "The children of Nome were already dying in the dark winter of nineteen twenty-five. And that was only the beginning of a nightmare that would trap the entire isolated town. Dr Curtis Welch realized he had a catastrophic problem inside the hospital walls. His entire supply of diphtheria antitoxin had expired months ago without replacement. And a deadly epidemic was spreading rapidly through the closed community."
   }
 ]
