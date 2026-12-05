@@ -4524,5 +4524,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "DOzELLn_dz4",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why Did 400 People Dance Themselves to Death in 1518?",
+    "topic": "The Dancing Plague of 1518: The Bizarre Strassburg Epidemic Where Hundreds Danced Themselves to Exhaustion and Death",
+    "published_at": "2026-12-05",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 142.3,
+        "audio_seconds": 438.5
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 56,
+        "fallback_scenes": 0,
+        "seconds": 250.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THEY COULDNT STOP"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 21 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "Hundreds of perfectly healthy citizens in 1518 suddenly began dancing in the streets of Strassburg, and they simply could not stop. And that is not even the strangest part, because the city authorities actually hired professional musicians to speed them up. The strange epidemic began in July when a lone woman stepped into the hot summer air and started moving her feet. Her name was Frau Troffea, and within days her solitary movement had transformed into an unstoppable contagion. For six agonizing days, she danced without food, water, or rest, her feet bleeding through her shoes."
   }
 ]
