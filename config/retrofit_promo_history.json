@@ -142,5 +142,11 @@
     "hook": "Max Payne is broken on modern PCs. Here's the one-click fix.",
     "at": "20261203-2043",
     "buffer_post": "6b11d4664626a6e3999ac6c1"
+  },
+  {
+    "id": "max-payne-2",
+    "hook": "Max Payne 2 is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261205-0238",
+    "buffer_post": "6b137939553e4aa09cdf64b6"
   }
 ]
