@@ -2941,5 +2941,88 @@
         "YT_SEARCH": 3
       }
     }
+  },
+  {
+    "video_id": "tQskoP3SSKk",
+    "published_at": "2026-11-28",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Brutal King Who Trapped His Own Inventor in an Inescapable Labyrinth",
+    "stats": {
+      "views": 6,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 28.0,
+      "avg_view_percentage": 62.09,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 4,
+        "YT_SEARCH": 2
+      }
+    }
+  },
+  {
+    "video_id": "_HyzpUTHWYk",
+    "published_at": "2026-11-28",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "The Romanov Prince Who Survived the First Execution Barrage",
+    "stats": {
+      "views": 2,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 8.0,
+      "avg_view_percentage": 1.9299999999999997,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 2
+      }
+    }
+  },
+  {
+    "video_id": "jT97rRS-ZzQ",
+    "published_at": "2026-11-29",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Lonely Radio Operator Who Stayed Behind in Burning Singapore in 1942",
+    "stats": {
+      "views": 195,
+      "minutes_watched": 6.0,
+      "avg_view_duration_s": 10.0,
+      "avg_view_percentage": 19.7,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 190,
+        "YT_SEARCH": 5,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "VMAWr5VHTVU",
+    "published_at": "2026-11-29",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Glowing Blue Powder Sparked a Nuclear Nightmare",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 3.0,
+      "avg_view_percentage": 0.72,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "EXT_URL": 1
+      }
+    }
   }
 ]

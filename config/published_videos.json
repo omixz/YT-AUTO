@@ -4034,7 +4034,7 @@
     "title": "The Brutal King Who Trapped His Own Inventor in an Inescapable Labyrinth",
     "topic": "The Blind Justice of King Minos: How the brutal king forced the inventor Daedalus to design a inescapable labyrinth, only for Daedalus to watch his own son plunge into the sea after escaping it",
     "published_at": "2026-11-28",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4059,7 +4059,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 6,
+    "avg_view_pct": 62.1
   },
   {
     "video_id": "_HyzpUTHWYk",
@@ -4068,7 +4070,7 @@
     "title": "The Romanov Prince Who Survived the First Execution Barrage",
     "topic": "The Lost Boy of the Romanovs: The Gruesome 1917 Escape Attempt That Everyone Forgot",
     "published_at": "2026-11-28",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4097,7 +4099,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "A burning crate, a hidden cellar, and a boy who was supposed to vanish from history forever. Most histories claim the Romanov family was simply marched into a basement and executed in cold blood. But what if I told you the Tsarevich Alexei actually survived the first terrifying barrage of lead? We need to go back to the stifling summer of nineteen seventeen in the remote Urals. The empire had already collapsed like a house of cards under Nicholas the Second."
+    "seed": "A burning crate, a hidden cellar, and a boy who was supposed to vanish from history forever. Most histories claim the Romanov family was simply marched into a basement and executed in cold blood. But what if I told you the Tsarevich Alexei actually survived the first terrifying barrage of lead? We need to go back to the stifling summer of nineteen seventeen in the remote Urals. The empire had already collapsed like a house of cards under Nicholas the Second.",
+    "views": 2,
+    "avg_view_pct": 1.9
   },
   {
     "video_id": "jT97rRS-ZzQ",
@@ -4106,7 +4110,7 @@
     "title": "The Lonely Radio Operator Who Stayed Behind in Burning Singapore in 1942",
     "topic": "The phantom radio operator of Singapore on February 15, 1942, who stayed behind in a burning telegraph station tapping out a heartbreaking final message to Melbourne as Japanese troops breached the doors, buying the Allies vital hours to sink fleeing merchant ships in the strait.",
     "published_at": "2026-11-29",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4131,7 +4135,10 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 195,
+    "avg_view_pct": 19.7,
+    "followups_queued": "2026-12-06"
   },
   {
     "video_id": "VMAWr5VHTVU",
@@ -4140,7 +4147,7 @@
     "title": "How a Glowing Blue Powder Sparked a Nuclear Nightmare",
     "topic": "The Ticking Time Bomb of Cobalt-60: How a Stolen Hospital Machine Accidentally Poisoned an Entire Brazilian City",
     "published_at": "2026-11-29",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4169,7 +4176,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "An abandoned cancer clinic left behind a silent, glowing machine of death that would poison an entire city. In September 1987, two scavengers broke into the ruined concrete shell of the Institute Goiano de Radioterapia in Brazil. They were looking for scrap metal to sell, completely unaware of the heavy, lethal object left inside the abandoned bunker. They stumbled upon a massive, heavy rotating head from a radiotherapy unit containing a highly radioactive capsule. Thinking it was valuable scrap, they decided to load the heavy lead-shielded casing onto a wheelbarrow and haul it away."
+    "seed": "An abandoned cancer clinic left behind a silent, glowing machine of death that would poison an entire city. In September 1987, two scavengers broke into the ruined concrete shell of the Institute Goiano de Radioterapia in Brazil. They were looking for scrap metal to sell, completely unaware of the heavy, lethal object left inside the abandoned bunker. They stumbled upon a massive, heavy rotating head from a radiotherapy unit containing a highly radioactive capsule. Thinking it was valuable scrap, they decided to load the heavy lead-shielded casing onto a wheelbarrow and haul it away.",
+    "views": 1,
+    "avg_view_pct": 0.7
   },
   {
     "video_id": "1-6kKd5Pl4Y",
