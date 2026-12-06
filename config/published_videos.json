@@ -4561,5 +4561,41 @@
       ]
     },
     "seed": "Hundreds of perfectly healthy citizens in 1518 suddenly began dancing in the streets of Strassburg, and they simply could not stop. And that is not even the strangest part, because the city authorities actually hired professional musicians to speed them up. The strange epidemic began in July when a lone woman stepped into the hot summer air and started moving her feet. Her name was Frau Troffea, and within days her solitary movement had transformed into an unstoppable contagion. For six agonizing days, she danced without food, water, or rest, her feet bleeding through her shoes."
+  },
+  {
+    "video_id": "NG6-A_KC_fM",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Greek King Whose Touch Turned His Daughter Into Gold",
+    "topic": "The Final Meal of King Midas: How a monarch's desperate prayer for endless wealth turned his own daughter into a living, weeping statue of solid gold in his arms",
+    "published_at": "2026-12-06",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 26.9,
+        "audio_seconds": 47.0
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 8,
+        "fallback_scenes": 0,
+        "seconds": 40.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "HIS DAUGHTER TURNED TO GOLD"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 20 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
