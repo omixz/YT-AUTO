@@ -148,5 +148,11 @@
     "hook": "Max Payne 2 is broken on modern PCs. Here's the one-click fix.",
     "at": "20261205-0238",
     "buffer_post": "6b137939553e4aa09cdf64b6"
+  },
+  {
+    "id": "gta-3",
+    "hook": "Grand Theft Auto III is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261206-0154",
+    "buffer_post": "6b14c04bb4760ec00e35d1c6"
   }
 ]
