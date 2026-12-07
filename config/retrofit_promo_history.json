@@ -154,5 +154,11 @@
     "hook": "Grand Theft Auto III is broken on modern PCs. Here's the one-click fix.",
     "at": "20261206-0154",
     "buffer_post": "6b14c04bb4760ec00e35d1c6"
+  },
+  {
+    "id": "gta-vc",
+    "hook": "Grand Theft Auto: Vice City is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261207-0202",
+    "buffer_post": "6b1613be33eb5c4cdc60b363"
   }
 ]
