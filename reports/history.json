@@ -3024,5 +3024,27 @@
         "EXT_URL": 1
       }
     }
+  },
+  {
+    "video_id": "1-6kKd5Pl4Y",
+    "published_at": "2026-11-30",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Pacifist Spy Who Outsmarted the Gestapo in Paris",
+    "stats": {
+      "views": 142,
+      "minutes_watched": 4.0,
+      "avg_view_duration_s": 14.0,
+      "avg_view_percentage": 26.32,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 138,
+        "YT_SEARCH": 4,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]

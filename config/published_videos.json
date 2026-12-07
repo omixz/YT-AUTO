@@ -4187,7 +4187,7 @@
     "title": "The Pacifist Spy Who Outsmarted the Gestapo in Paris",
     "topic": "The clandestine night drop of SOE agent Noor Inayat Khan into Paris in June 1943, where the gentle, pacifist wireless operator held her post in a safe house while Gestapo footsteps echoed on the stairs, stubbornly transmitting vital resistance codes until the bitter end.",
     "published_at": "2026-11-30",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4212,7 +4212,10 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 142,
+    "avg_view_pct": 26.3,
+    "followups_queued": "2026-12-07"
   },
   {
     "video_id": "5uvWuB5vE30",

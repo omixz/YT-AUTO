@@ -1,8 +1,8 @@
 {
-  "videos": 101,
+  "videos": 102,
   "overall": {
-    "avg_views": 46.0,
-    "avg_view_pct": 34.5
+    "avg_views": 46.9,
+    "avg_view_pct": 34.4
   },
   "by_niche": {
     "ancient_civilizations": {
@@ -36,9 +36,9 @@
       "videos": 42
     },
     "world_wars": {
-      "avg_views": 149.4,
-      "avg_view_pct": 32.9,
-      "videos": 17
+      "avg_views": 149.0,
+      "avg_view_pct": 32.6,
+      "videos": 18
     }
   },
   "by_format": {
@@ -48,9 +48,9 @@
       "videos": 56
     },
     "shorts": {
-      "avg_views": 84.9,
-      "avg_view_pct": 58.1,
-      "videos": 41
+      "avg_views": 86.2,
+      "avg_view_pct": 57.3,
+      "videos": 42
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,16 +65,16 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 59.5,
-      "avg_view_pct": 39.3,
-      "videos": 75
+      "avg_views": 60.6,
+      "avg_view_pct": 39.1,
+      "videos": 76
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 42.1,
-      "avg_view_pct": 37.0,
-      "videos": 63
+      "avg_views": 43.7,
+      "avg_view_pct": 36.8,
+      "videos": 64
     },
     "year": {
       "avg_views": 52.3,
@@ -89,16 +89,16 @@
       "videos": 2
     },
     "statement": {
-      "avg_views": 45.6,
+      "avg_views": 46.5,
       "avg_view_pct": 34.2,
-      "videos": 99
+      "videos": 100
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 52.2,
-      "avg_view_pct": 39.1,
-      "videos": 72
+      "avg_views": 53.4,
+      "avg_view_pct": 39.0,
+      "videos": 73
     },
     "<=50": {
       "avg_views": 25.8,
