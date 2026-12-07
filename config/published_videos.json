@@ -4644,5 +4644,41 @@
       ]
     },
     "seed": "World class biblical scholars spent years authenticating ancient fragments that turned out to be written on modern chicken skin. What made this forgery ring so terrifying wasn't just the fake texts, but how easily it slipped past the greatest minds in history. To understand how this deception worked, we have to look back at the greatest archaeological find of the twentieth century. In nineteen forty seven, Bedouin shepherds stumbled upon ancient jars hidden in caves along the Dead Sea. Inside those jars were ancient Hebrew and Aramaic texts that completely transformed our understanding of biblical history."
+  },
+  {
+    "video_id": "-kKCN4rxq54",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Tantalus Was Condemned to Die of Infinite Thirst Forever",
+    "topic": "The Boiling Lake of Tartarus: The Eternal, Horrific Punishment of Tantalus, Condemned to Die of Infinite Thirst Beneath Fruit He Can Never Touch",
+    "published_at": "2026-12-07",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 27.0,
+        "audio_seconds": 44.5
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 30.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "NEVER QUENCHED"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
