@@ -4720,5 +4720,39 @@
       ]
     },
     "seed": "A single stray domestic pig almost started a catastrophic war between the United States and the British Empire. And the bizarre, forgotten reason why will completely change how you see international diplomacy forever. The year was eighteen fifty nine, and San Juan Island was stubbornly claimed by two great powers. A previous boundary treaty had settled the mainland, leaving this water archipelago completely ambiguous. Seizing this vacuum, the Hudson's Bay Company established a sprawling sheep farm on the southern tip."
+  },
+  {
+    "video_id": "7XhjIiUeI9U",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why the Aesir Executed Mimir and Started a Divine War",
+    "topic": "The Frozen Nightmare of the Vanir Host: The Brutal, Blood-Drenched Execution of Mimir by the Aesir That Sparked the First Divine War",
+    "published_at": "2026-12-08",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 18.9,
+        "audio_seconds": 50.9
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 33.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THEY SEVERED HIS HEAD"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
