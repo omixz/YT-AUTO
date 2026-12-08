@@ -4683,5 +4683,42 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "4ksKgh_T1Yc",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Stray Pig Nearly Sparked a British-American War in 1859",
+    "topic": "The 1838 Pig War Crisis: How a Single Stray Domestic Hog on San Juan Island Nearly Triggered an All-Out Military Conflict Between the British Empire and the United States",
+    "published_at": "2026-12-08",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 197.8,
+        "audio_seconds": 597.2
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 69,
+        "fallback_scenes": 0,
+        "seconds": 384.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "PIG ALMOST STARTED WORLD WAR"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "A single stray domestic pig almost started a catastrophic war between the United States and the British Empire. And the bizarre, forgotten reason why will completely change how you see international diplomacy forever. The year was eighteen fifty nine, and San Juan Island was stubbornly claimed by two great powers. A previous boundary treaty had settled the mainland, leaving this water archipelago completely ambiguous. Seizing this vacuum, the Hudson's Bay Company established a sprawling sheep farm on the southern tip."
   }
 ]
