@@ -1,7 +1,7 @@
 {
-  "videos": 102,
+  "videos": 104,
   "overall": {
-    "avg_views": 46.9,
+    "avg_views": 53.7,
     "avg_view_pct": 34.4
   },
   "by_niche": {
@@ -11,9 +11,9 @@
       "videos": 6
     },
     "dark_history": {
-      "avg_views": 15.8,
-      "avg_view_pct": 27.2,
-      "videos": 14
+      "avg_views": 15.0,
+      "avg_view_pct": 27.9,
+      "videos": 15
     },
     "modern_history": {
       "avg_views": 8.1,
@@ -21,9 +21,9 @@
       "videos": 10
     },
     "mythology": {
-      "avg_views": 7.3,
-      "avg_view_pct": 95.6,
-      "videos": 11
+      "avg_views": 73.2,
+      "avg_view_pct": 90.2,
+      "videos": 12
     },
     "science_history": {
       "avg_views": 12.0,
@@ -44,13 +44,13 @@
   "by_format": {
     "longform": {
       "avg_views": 6.8,
-      "avg_view_pct": 15.7,
-      "videos": 56
+      "avg_view_pct": 16.1,
+      "videos": 57
     },
     "shorts": {
-      "avg_views": 86.2,
-      "avg_view_pct": 57.3,
-      "videos": 42
+      "avg_views": 102.8,
+      "avg_view_pct": 56.7,
+      "videos": 43
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,16 +65,16 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 60.6,
-      "avg_view_pct": 39.1,
-      "videos": 76
+      "avg_views": 69.3,
+      "avg_view_pct": 39.0,
+      "videos": 78
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 43.7,
-      "avg_view_pct": 36.8,
-      "videos": 64
+      "avg_views": 54.5,
+      "avg_view_pct": 36.7,
+      "videos": 66
     },
     "year": {
       "avg_views": 52.3,
@@ -89,16 +89,16 @@
       "videos": 2
     },
     "statement": {
-      "avg_views": 46.5,
+      "avg_views": 53.5,
       "avg_view_pct": 34.2,
-      "videos": 100
+      "videos": 102
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 53.4,
-      "avg_view_pct": 39.0,
-      "videos": 73
+      "avg_views": 62.7,
+      "avg_view_pct": 38.8,
+      "videos": 75
     },
     "<=50": {
       "avg_views": 25.8,

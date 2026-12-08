@@ -4224,7 +4224,7 @@
     "title": "The Failed Scholar Who Sparked History's Deadliest Civil War",
     "topic": "The Taiping Heavenly Kingdom: The 19th-Century Chinese Civil War Sparked by a Man Who Believed He Was the Younger Brother of Jesus",
     "published_at": "2026-12-01",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4250,7 +4250,9 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     },
-    "seed": "A single failing exam score in Canton triggered the deadliest civil war in human history. But that failure wasn't just a personal tragedy. It opened the door to a delusion that would cost twenty million lives. In eighteen thirty-six, Hong Xiuquan failed his imperial examinations for the third consecutive time. The stress of utter failure shattered his mind, plunging him into a delirious fever dream that lasted days. In his hallucination, he ascended to a golden heavenly palace where a majestic old man with a golden beard gave him a sword."
+    "seed": "A single failing exam score in Canton triggered the deadliest civil war in human history. But that failure wasn't just a personal tragedy. It opened the door to a delusion that would cost twenty million lives. In eighteen thirty-six, Hong Xiuquan failed his imperial examinations for the third consecutive time. The stress of utter failure shattered his mind, plunging him into a delirious fever dream that lasted days. In his hallucination, he ascended to a golden heavenly palace where a majestic old man with a golden beard gave him a sword.",
+    "views": 4,
+    "avg_view_pct": 36.6
   },
   {
     "video_id": "_lTvFcSzGsM",
@@ -4259,7 +4261,7 @@
     "title": "The Assyrian King Who Burned His Entire Palace and Empire to Ash",
     "topic": "The Self-Immolation of Sardanapalus: The decadent Assyrian king who, when trapped in his burning palace by rebels, built a massive pyre of gold and concubines and burned his entire empire to ash around himself",
     "published_at": "2026-12-01",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4284,7 +4286,10 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 799,
+    "avg_view_pct": 31.5,
+    "followups_queued": "2026-12-08"
   },
   {
     "video_id": "Zvn0Mbe0GBU",
