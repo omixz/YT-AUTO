@@ -160,5 +160,11 @@
     "hook": "Grand Theft Auto: Vice City is broken on modern PCs. Here's the one-click fix.",
     "at": "20261207-0202",
     "buffer_post": "6b1613be33eb5c4cdc60b363"
+  },
+  {
+    "id": "gta-sa",
+    "hook": "Grand Theft Auto: San Andreas is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261208-0655",
+    "buffer_post": "6b17a9ce7206e7ff62111aba"
   }
 ]
