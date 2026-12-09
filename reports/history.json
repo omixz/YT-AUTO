@@ -3089,5 +3089,46 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "Zvn0Mbe0GBU",
+    "published_at": "2026-12-02",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Talking 1817 Spirit Tormented a Tennessee Family",
+    "stats": {
+      "views": 3,
+      "minutes_watched": 2.0,
+      "avg_view_duration_s": 44.0,
+      "avg_view_percentage": 7.580000000000001,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 3
+      }
+    }
+  },
+  {
+    "video_id": "1Y6WocF5E0g",
+    "published_at": "2026-12-02",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Mortal Weaver Who Challenged Athena And Paid With Her Humanity",
+    "stats": {
+      "views": 71,
+      "minutes_watched": 2.0,
+      "avg_view_duration_s": 13.0,
+      "avg_view_percentage": 31.16,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 66,
+        "YT_SEARCH": 5
+      }
+    }
   }
 ]

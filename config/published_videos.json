@@ -4298,7 +4298,7 @@
     "title": "How a Talking 1817 Spirit Tormented a Tennessee Family",
     "topic": "The Bell Witch Poltergeist of 1817: The Tennessee Family Tormented by a Talking Spirit That Predicted Death and Visited Abraham Lincoln",
     "published_at": "2026-12-02",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4327,7 +4327,9 @@
         "first sentence is 22 words (aim for 14 or fewer)"
       ]
     },
-    "seed": "In 1817, a Tennessee family was brutally terrorized by a talking spirit that predicted deaths and even visited a young Abraham Lincoln. And the reason why will change how you see American folklore forever, especially once you realize it was witnessed by hundreds of people. But that is only the beginning of a terrifying four-year nightmare that baffled early American statesmen and frontiersmen alike. And what happened next was even stranger, involving physical attacks that left entire communities paralyzed with fear. To understand the sheer terror, we have to travel back to the rural farmlands of Robertson County, Tennessee."
+    "seed": "In 1817, a Tennessee family was brutally terrorized by a talking spirit that predicted deaths and even visited a young Abraham Lincoln. And the reason why will change how you see American folklore forever, especially once you realize it was witnessed by hundreds of people. But that is only the beginning of a terrifying four-year nightmare that baffled early American statesmen and frontiersmen alike. And what happened next was even stranger, involving physical attacks that left entire communities paralyzed with fear. To understand the sheer terror, we have to travel back to the rural farmlands of Robertson County, Tennessee.",
+    "views": 3,
+    "avg_view_pct": 7.6
   },
   {
     "video_id": "1Y6WocF5E0g",
@@ -4336,7 +4338,7 @@
     "title": "The Mortal Weaver Who Challenged Athena And Paid With Her Humanity",
     "topic": "The Fatal Hubris of Arachne: The weaving contest between a mortal weaver and the goddess Athena that ended in a horrific curse, transforming the girl into the world's very first spider hanging from a web of eternal dread",
     "published_at": "2026-12-02",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4361,7 +4363,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 71,
+    "avg_view_pct": 31.2
   },
   {
     "video_id": "sGg0tNGQhXU",
