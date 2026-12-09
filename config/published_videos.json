@@ -4759,5 +4759,39 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "2MDLToeytxE",
+    "niche": "dark_history",
+    "format": "shorts",
+    "title": "How Entebbe Hijackers Sorted Passengers by Religion",
+    "topic": "The 1977 Entebbe Hostage Selection: How German Hijackers Terrifyingly Separated Jewish Passengers from Non-Jewish Captives Inside a Ugandan Terminal at Gunpoint",
+    "published_at": "2026-12-09",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 21.1,
+        "audio_seconds": 51.1
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 25.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE SELECTION"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
