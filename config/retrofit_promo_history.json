@@ -166,5 +166,11 @@
     "hook": "Grand Theft Auto: San Andreas is broken on modern PCs. Here's the one-click fix.",
     "at": "20261208-0655",
     "buffer_post": "6b17a9ce7206e7ff62111aba"
+  },
+  {
+    "id": "fallout-3",
+    "hook": "Fallout 3 is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261209-0501",
+    "buffer_post": "6b18e09c94ff621856412e95"
   }
 ]
