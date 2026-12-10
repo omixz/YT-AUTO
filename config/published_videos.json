@@ -4797,5 +4797,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "40WipT9ILp8",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why the Australian Army Lost a War Against 20,000 Emus",
+    "topic": "The 1932 Australian Emu War: How the Military Sent Machine Gunners to Wage Open Combat Against 20,000 Giant Flightless Birds\u2014and Lost",
+    "published_at": "2026-12-10",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 206.9,
+        "audio_seconds": 509.4
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 64,
+        "fallback_scenes": 0,
+        "seconds": 402.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THEY SENT THE ARMY AGAINST BIRDS"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "In nineteen thirty two, the Australian army marched into the desert to fight twenty thousand giant birds. And they lost. But what happened next was even stranger, because this was not a wildlife cull gone wrong. It was a formal military campaign. To understand how Australia ended up declaring war on its own national bird, we have to look at the Great Depression. Wheat farmers in Western Australia were struggling to survive when an unexpected migration hit their lands. Twenty thousand emus, fresh from their breeding grounds, descended upon the agricultural frontier looking for food and water."
   }
 ]
