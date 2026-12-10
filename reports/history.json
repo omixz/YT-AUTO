@@ -3130,5 +3130,47 @@
         "YT_SEARCH": 5
       }
     }
+  },
+  {
+    "video_id": "sGg0tNGQhXU",
+    "published_at": "2026-12-03",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why Did 80 Million Trees Fall Without an Impact Crater?",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
+  },
+  {
+    "video_id": "7ii2eNr4zTQ",
+    "published_at": "2026-12-03",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Bizarre Trial of a Dead Pope in 897 AD",
+    "stats": {
+      "views": 330,
+      "minutes_watched": 38.0,
+      "avg_view_duration_s": 14.0,
+      "avg_view_percentage": 37.78,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 1,
+      "traffic_sources": {
+        "SHORTS": 322,
+        "YT_SEARCH": 6,
+        "YT_OTHER_PAGE": 1,
+        "HASHTAGS": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
