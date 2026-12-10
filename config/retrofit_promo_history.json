@@ -172,5 +172,11 @@
     "hook": "Fallout 3 is broken on modern PCs. Here's the one-click fix.",
     "at": "20261209-0501",
     "buffer_post": "6b18e09c94ff621856412e95"
+  },
+  {
+    "id": "fallout-nv",
+    "hook": "Fallout: New Vegas is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261210-0900",
+    "buffer_post": "6b1a6a369e60d6d5f69214c5"
   }
 ]
