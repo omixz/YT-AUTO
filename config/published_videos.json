@@ -4453,7 +4453,7 @@
     "title": "Why Ancient Greeks Feared the Oracle of Trophonius",
     "topic": "The Terrifying Oracle of Trophonius: The agonizing underground ritual where ancient Greeks crawled backward into a dark, suffocating cave to have their minds permanently broken by terrifying visions of the future",
     "published_at": "2026-12-04",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4478,7 +4478,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 81,
+    "avg_view_pct": 35.9
   },
   {
     "video_id": "7Xzli9IHZv0",

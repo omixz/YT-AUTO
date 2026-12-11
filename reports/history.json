@@ -3172,5 +3172,28 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "llqwyVNBaqc",
+    "published_at": "2026-12-04",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Ancient Greeks Feared the Oracle of Trophonius",
+    "stats": {
+      "views": 81,
+      "minutes_watched": 5.0,
+      "avg_view_duration_s": 14.0,
+      "avg_view_percentage": 35.85,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 77,
+        "YT_SEARCH": 3,
+        "YT_OTHER_PAGE": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
