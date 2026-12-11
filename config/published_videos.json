@@ -4873,5 +4873,43 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "dZVcODRyjhg",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Single Sticking Control Rod Triggered the SL-1 Disaster",
+    "topic": "The 1961 Deep River Atomic Explosion: The Forgotten Army Specialist Who Was Vaporized Inside a Control Room by America's First Fatal Nuclear Reactor Meltdown",
+    "published_at": "2026-12-11",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 179.4,
+        "audio_seconds": 540.8
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 67,
+        "fallback_scenes": 0,
+        "seconds": 289.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "VAPORIZED INSIDE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 19 words (aim for 14 or fewer)",
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "Everything you know about nuclear safety is wrong, because in nineteen sixty-one, a reactor literally jumped off its foundation. And the reason why will change how you see the dawn of the atomic age forever. On January third, nineteen sixty-one, deep in the cold Idaho desert, three men walked into a disaster waiting to happen. They were stationed at the Stationary Low-Power Reactor Number One, known simply as SL-ONE. It was an experimental military reactor designed to provide remote power to distant arctic bases."
   }
 ]
