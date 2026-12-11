@@ -178,5 +178,11 @@
     "hook": "Fallout: New Vegas is broken on modern PCs. Here's the one-click fix.",
     "at": "20261210-0900",
     "buffer_post": "6b1a6a369e60d6d5f69214c5"
+  },
+  {
+    "id": "oblivion",
+    "hook": "The Elder Scrolls IV: Oblivion is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261211-1035",
+    "buffer_post": "6b1bd20971b62b5b5760f3f8"
   }
 ]
