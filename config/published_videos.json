@@ -4911,5 +4911,39 @@
       ]
     },
     "seed": "Everything you know about nuclear safety is wrong, because in nineteen sixty-one, a reactor literally jumped off its foundation. And the reason why will change how you see the dawn of the atomic age forever. On January third, nineteen sixty-one, deep in the cold Idaho desert, three men walked into a disaster waiting to happen. They were stationed at the Stationary Low-Power Reactor Number One, known simply as SL-ONE. It was an experimental military reactor designed to provide remote power to distant arctic bases."
+  },
+  {
+    "video_id": "IwE-6CmRE78",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The King Who Built His Own Funeral Pyre in 546 BCE",
+    "topic": "The desperate midnight arson of King Croesus in 546 BCE who built his own towering funeral pyre on the citadel of Sardis to cheat the invading Persian army of their ultimate victory",
+    "published_at": "2026-12-11",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 21.7,
+        "audio_seconds": 51.1
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 8,
+        "fallback_scenes": 0,
+        "seconds": 41.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE KING WHO LIT HIS OWN PYRE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
