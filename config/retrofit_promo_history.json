@@ -184,5 +184,11 @@
     "hook": "The Elder Scrolls IV: Oblivion is broken on modern PCs. Here's the one-click fix.",
     "at": "20261211-1035",
     "buffer_post": "6b1bd20971b62b5b5760f3f8"
+  },
+  {
+    "id": "skyrim-le",
+    "hook": "The Elder Scrolls V: Skyrim is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261212-1044",
+    "buffer_post": "6b1d25996424bceeb20f8197"
   }
 ]
