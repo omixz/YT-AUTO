@@ -4984,5 +4984,39 @@
       ]
     },
     "seed": "Thousands of Americans packed their cars in 1938 to flee a Martian invasion that was entirely fake. But the true story behind Orson Welles's famous broadcast is much stranger than a simple misunderstanding. To understand how a nation panicked, we have to look at the tense political atmosphere of late October 1938. Europe was trembling on the brink of war, and radio listeners were already thoroughly on edge. Nightly news broadcasts brought terrifying reports of foreign aggression directly into American living rooms."
+  },
+  {
+    "video_id": "th0OeynRaEY",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Queen Who Marched Through Macedonia With Snakes and Daggers",
+    "topic": "The violent palace coup of Queen Olympias in 317 BCE who marched through the halls of Macedonia in religious frenzy to execute her rival Philip Arridaeus and force his queen to hang herself with her own sash",
+    "published_at": "2026-12-12",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 32.2,
+        "audio_seconds": 43.7
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 46.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "HER FIERCE REVENGE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
