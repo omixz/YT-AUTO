@@ -4947,5 +4947,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "s6RjrzRrD1U",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How Orson Welles Accidentally Sparked a National Panic in 1938",
+    "topic": "The 1938 Panic Broadcast of The War of the Worlds: The Night an Entire American Nation Armed Themselves and Fled Their Homes Because of a Fake Radio Invasion",
+    "published_at": "2026-12-12",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 169.6,
+        "audio_seconds": 554.1
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 63,
+        "fallback_scenes": 0,
+        "seconds": 274.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE FAKE INVASION THAT PANICKED AMERICA"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "Thousands of Americans packed their cars in 1938 to flee a Martian invasion that was entirely fake. But the true story behind Orson Welles's famous broadcast is much stranger than a simple misunderstanding. To understand how a nation panicked, we have to look at the tense political atmosphere of late October 1938. Europe was trembling on the brink of war, and radio listeners were already thoroughly on edge. Nightly news broadcasts brought terrifying reports of foreign aggression directly into American living rooms."
   }
 ]
