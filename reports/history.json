@@ -3195,5 +3195,50 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "nzmF6EWMH5A",
+    "published_at": "2026-12-05",
+    "niche": "modern_history",
+    "format": "shorts",
+    "title": "How a Routine NATO Exercise Almost Caused WWIII in 1981",
+    "stats": {
+      "views": 78,
+      "minutes_watched": 2.0,
+      "avg_view_duration_s": 12.0,
+      "avg_view_percentage": 24.06,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 67,
+        "YT_SEARCH": 10,
+        "YT_OTHER_PAGE": 1
+      }
+    }
+  },
+  {
+    "video_id": "DOzELLn_dz4",
+    "published_at": "2026-12-05",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why Did 400 People Dance Themselves to Death in 1518?",
+    "stats": {
+      "views": 12,
+      "minutes_watched": 3.0,
+      "avg_view_duration_s": 40.0,
+      "avg_view_percentage": 9.16,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SUBSCRIBER": 7,
+        "RELATED_VIDEO": 4,
+        "YT_SEARCH": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
