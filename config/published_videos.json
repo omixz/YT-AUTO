@@ -5022,5 +5022,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "eGpvpstkhB0",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "How a Childhood Memory Solved a 1957 Disappearance 50 Years Later",
+    "topic": "The 1957 aftermath of the Maria Ridulph disappearance, focusing on the moment a terrified childhood friend walked into an Illinois police station decades later to confess she had witnessed the entire abduction from behind a frost-covered window.",
+    "published_at": "2026-12-13",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 139.0,
+        "audio_seconds": 454.9
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 62,
+        "fallback_scenes": 0,
+        "seconds": 260.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "SEEN THROUGH THE FROST"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "A frosty windowpane in 1957 Illinois hid a dark secret that would remain buried for over forty years. Most people thought the Maria Ridulph disappearance was a cold trail with zero hope of justice. But what happened next was worse, because the killer was hiding in plain sight. In December 1957, Sycamore, Illinois was the kind of idyllic town where kids played freely outside without a single worry. Eight-year-old Maria Ridulph stepped out into the crisp winter air to play with her friends near her home. She crossed paths with a friendly young man who offered a piggyback ride and a sweet treat."
   }
 ]
