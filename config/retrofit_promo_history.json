@@ -190,5 +190,11 @@
     "hook": "The Elder Scrolls V: Skyrim is broken on modern PCs. Here's the one-click fix.",
     "at": "20261212-1044",
     "buffer_post": "6b1d25996424bceeb20f8197"
+  },
+  {
+    "id": "morrowind",
+    "hook": "The Elder Scrolls III: Morrowind is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261213-0853",
+    "buffer_post": "6b1e5cf774fb1334093ff66d"
   }
 ]
