@@ -3240,5 +3240,46 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "NG6-A_KC_fM",
+    "published_at": "2026-12-06",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Greek King Whose Touch Turned His Daughter Into Gold",
+    "stats": {
+      "views": 27,
+      "minutes_watched": 4.0,
+      "avg_view_duration_s": 13.0,
+      "avg_view_percentage": 28.43,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 22,
+        "YT_SEARCH": 4,
+        "EXT_URL": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "KYRfCv_A8F0",
+    "published_at": "2026-12-06",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How Chicken Skin Fooled World-Class Biblical Scholars",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
   }
 ]
