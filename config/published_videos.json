@@ -5059,5 +5059,41 @@
       ]
     },
     "seed": "A frosty windowpane in 1957 Illinois hid a dark secret that would remain buried for over forty years. Most people thought the Maria Ridulph disappearance was a cold trail with zero hope of justice. But what happened next was worse, because the killer was hiding in plain sight. In December 1957, Sycamore, Illinois was the kind of idyllic town where kids played freely outside without a single worry. Eight-year-old Maria Ridulph stepped out into the crisp winter air to play with her friends near her home. She crossed paths with a friendly young man who offered a piggyback ride and a sweet treat."
+  },
+  {
+    "video_id": "1IEFI71oaD0",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Pope Who Dragged His Dead Enemy Out of the Grave For a Second Trial",
+    "topic": "The post-mortem trial vengeance of Pope Sergius III in 904 AD, who dragged the corpse of his enemy Pope Stephen VI out of the grave to be re-tried, stripped of his sacred vestments, and thrown back into the Tiber River.",
+    "published_at": "2026-12-13",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 24.0,
+        "audio_seconds": 41.4
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 31.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "TRIAL OF A CORPSE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
