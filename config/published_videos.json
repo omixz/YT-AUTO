@@ -5099,5 +5099,42 @@
         "first sentence is 18 words (aim for 14 or fewer)"
       ]
     }
+  },
+  {
+    "video_id": "YRF6Ww9iX2U",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Girl Who Vanished Into a Vermont Snowstorm in 1946",
+    "topic": "The chilling 1946 disappearance of 18-year-old Paula Weldon from a Bennington, Vermont hiking trail, where a lone witness watched her step off the main path toward a steep ledge before she vanished entirely into the mist, leaving behind a frozen wilderness and an empty trail register.",
+    "published_at": "2026-12-14",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 186.8,
+        "audio_seconds": 564.8
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 51,
+        "fallback_scenes": 0,
+        "seconds": 358.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "STEPPED OFF TRAIL AND VANISHED"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 21 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "An eighteen year old college student walked into a snowy Vermont forest in nineteen forty six and simply ceased to exist. But that is only the beginning of the mystery, because the trail she took was crowded and the search involved hundreds of people. Her name was Paula Jean Weldon, a sophomore at Bennington College with a sharp mind and a love for long walks. On the afternoon of December first, nineteen forty six, she decided to hike a famous local route. She headed toward the Long Trail, a rugged path winding through the desolate wilderness of southern Vermont."
   }
 ]
