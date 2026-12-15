@@ -5213,5 +5213,42 @@
       ]
     },
     "seed": "One single blurred character on a scrap of bamboo nearly triggered an empire-ending border massacre. But that is only half the story, because the ink was running as a flash flood bore down on the garrison. Along the Hexi Corridor, the Han Dynasty relied on a vast relay network of timber and rammed-earth beacon towers. These remote stations were called ting, operated by overworked postal workers known as tingzhang. Zhao Guang was one such tingzhang stationed at the outer edge of the Gobi Desert, far from imperial help."
+  },
+  {
+    "video_id": "45FecbJeQic",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Bizarre Posthumous Trial and Burning of John Wycliffe in 1428",
+    "topic": "The grisly posthumous trial of John Wycliffe in 1428, where church authorities dug up his bones forty-four years after his death, burned them to fine ash, and scattered them into the River Swift as a final act of eternal spiritual damnation.",
+    "published_at": "2026-12-15",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 18.7,
+        "audio_seconds": 44.6
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 23.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "TRIED AFTER DEATH"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "hook opens with throat-clearing instead of the event itself",
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
