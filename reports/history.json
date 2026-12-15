@@ -3281,5 +3281,66 @@
       "subscribers_gained": 0,
       "traffic_sources": {}
     }
+  },
+  {
+    "video_id": "-kKCN4rxq54",
+    "published_at": "2026-12-07",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Tantalus Was Condemned to Die of Infinite Thirst Forever",
+    "stats": {
+      "views": 47,
+      "minutes_watched": 2.0,
+      "avg_view_duration_s": 19.0,
+      "avg_view_percentage": 44.25,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 42,
+        "YT_SEARCH": 5
+      }
+    }
+  },
+  {
+    "video_id": "4ksKgh_T1Yc",
+    "published_at": "2026-12-08",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Stray Pig Nearly Sparked a British-American War in 1859",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
+  },
+  {
+    "video_id": "7XhjIiUeI9U",
+    "published_at": "2026-12-08",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why the Aesir Executed Mimir and Started a Divine War",
+    "stats": {
+      "views": 33,
+      "minutes_watched": 4.0,
+      "avg_view_duration_s": 23.0,
+      "avg_view_percentage": 46.43,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 25,
+        "YT_SEARCH": 7,
+        "SUBSCRIBER": 1
+      }
+    }
   }
 ]
