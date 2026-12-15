@@ -5176,5 +5176,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "5Nk9_AyEpvE",
+    "niche": "ancient_civilizations",
+    "format": "longform",
+    "title": "The Han Postal Clerk Who Stopped a Xiongnu Ambush",
+    "topic": "The high-tension ordeal of a Han Dynasty 'Tingzhang' (post-station master) along the Hexi Corridor who had to decipher a faded bamboo slip message during a flash flood warning, knowing a single misread character would send thousands of border troops into an ambush by the Xiongnu.",
+    "published_at": "2026-12-15",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 222.4,
+        "audio_seconds": 500.9
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 67,
+        "fallback_scenes": 0,
+        "seconds": 320.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "SMUDGED INK ALMOST DOOMED CHINA"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "One single blurred character on a scrap of bamboo nearly triggered an empire-ending border massacre. But that is only half the story, because the ink was running as a flash flood bore down on the garrison. Along the Hexi Corridor, the Han Dynasty relied on a vast relay network of timber and rammed-earth beacon towers. These remote stations were called ting, operated by overworked postal workers known as tingzhang. Zhao Guang was one such tingzhang stationed at the outer edge of the Gobi Desert, far from imperial help."
   }
 ]
