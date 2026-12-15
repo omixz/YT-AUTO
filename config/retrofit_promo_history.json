@@ -196,5 +196,11 @@
     "hook": "The Elder Scrolls III: Morrowind is broken on modern PCs. Here's the one-click fix.",
     "at": "20261213-0853",
     "buffer_post": "6b1e5cf774fb1334093ff66d"
+  },
+  {
+    "id": "fear",
+    "hook": "F.E.A.R. is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261215-1507",
+    "buffer_post": "6b21579c50540622365643f5"
   }
 ]
