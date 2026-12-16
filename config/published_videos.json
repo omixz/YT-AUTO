@@ -5289,5 +5289,41 @@
       ]
     },
     "seed": "A wealthy twenty-two-year-old socialite walked into a crowded Fifth Avenue bookstore in broad daylight and simply vanished off the face of the Earth. And the most disturbing part of the mystery is not that Dorothy Arnold disappeared, but that her family spent millions to keep the investigation an absolute secret for weeks. To understand how a prominent heiress could vanish from the busiest street in America, we have to go back to a crisp December morning in Manhattan. Dorothy Arnold was born into immense privilege, the daughter of Francis Arnold, a wealthy importer whose fortune afforded her every luxury imaginable. Living in a lavish brownstone on East Seventy-Ninth Street, Dorothy enjoyed "
+  },
+  {
+    "video_id": "wRV0iMWOOc4",
+    "niche": "dark_history",
+    "format": "shorts",
+    "title": "Why London Matchgirls Risked Everything in 1888",
+    "topic": "The 1888 Matchgirls' Strike: How London's Poisonous White Phosphorus Factory Workers Fought Back Against Jaw Necrosis and Corporate Greed",
+    "published_at": "2026-12-16",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "kokoro",
+        "fell_back": false,
+        "seconds": 18.6,
+        "audio_seconds": 41.4
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 29.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "DISSOLVING JAWS"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
