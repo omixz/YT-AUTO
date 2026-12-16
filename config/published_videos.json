@@ -4792,7 +4792,7 @@
     "title": "How Entebbe Hijackers Sorted Passengers by Religion",
     "topic": "The 1977 Entebbe Hostage Selection: How German Hijackers Terrifyingly Separated Jewish Passengers from Non-Jewish Captives Inside a Ugandan Terminal at Gunpoint",
     "published_at": "2026-12-09",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -4817,7 +4817,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 15,
+    "avg_view_pct": 18.0
   },
   {
     "video_id": "40WipT9ILp8",

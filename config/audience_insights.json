@@ -1,8 +1,8 @@
 {
-  "videos": 116,
+  "videos": 117,
   "overall": {
-    "avg_views": 54.1,
-    "avg_view_pct": 33.1
+    "avg_views": 53.7,
+    "avg_view_pct": 33.0
   },
   "by_niche": {
     "ancient_civilizations": {
@@ -11,9 +11,9 @@
       "videos": 6
     },
     "dark_history": {
-      "avg_views": 12.0,
-      "avg_view_pct": 21.7,
-      "videos": 20
+      "avg_views": 12.1,
+      "avg_view_pct": 21.6,
+      "videos": 21
     },
     "modern_history": {
       "avg_views": 14.5,
@@ -48,9 +48,9 @@
       "videos": 62
     },
     "shorts": {
-      "avg_views": 101.7,
-      "avg_view_pct": 53.8,
-      "videos": 50
+      "avg_views": 100.0,
+      "avg_view_pct": 53.1,
+      "videos": 51
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,16 +65,16 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 67.7,
-      "avg_view_pct": 36.7,
-      "videos": 90
+      "avg_views": 67.1,
+      "avg_view_pct": 36.5,
+      "videos": 91
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 56.6,
-      "avg_view_pct": 35.8,
-      "videos": 74
+      "avg_views": 56.1,
+      "avg_view_pct": 35.6,
+      "videos": 75
     },
     "year": {
       "avg_views": 49.6,
@@ -89,16 +89,16 @@
       "videos": 4
     },
     "statement": {
-      "avg_views": 54.7,
-      "avg_view_pct": 33.4,
-      "videos": 112
+      "avg_views": 54.4,
+      "avg_view_pct": 33.3,
+      "videos": 113
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 58.5,
-      "avg_view_pct": 36.5,
-      "videos": 85
+      "avg_views": 58.0,
+      "avg_view_pct": 36.3,
+      "videos": 86
     },
     "<=50": {
       "avg_views": 46.9,

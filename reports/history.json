@@ -3342,5 +3342,26 @@
         "SUBSCRIBER": 1
       }
     }
+  },
+  {
+    "video_id": "2MDLToeytxE",
+    "published_at": "2026-12-09",
+    "niche": "dark_history",
+    "format": "shorts",
+    "title": "How Entebbe Hijackers Sorted Passengers by Religion",
+    "stats": {
+      "views": 15,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 9.0,
+      "avg_view_percentage": 17.98,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 14,
+        "YT_SEARCH": 1
+      }
+    }
   }
 ]
