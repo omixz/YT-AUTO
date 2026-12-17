@@ -214,5 +214,11 @@
     "hook": "Star Wars: Knights of the Old Republic is broken on modern PCs. Here's the one-click fix.",
     "at": "20261217-0134",
     "buffer_post": "6b233c3d9d055cc19db531ed"
+  },
+  {
+    "id": "kotor-2",
+    "hook": "Star Wars: Knights of the Old Republic II is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261217-2349",
+    "buffer_post": "6b24750fc0c7ba1de1630f60"
   }
 ]
