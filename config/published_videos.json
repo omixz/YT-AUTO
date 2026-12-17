@@ -5366,5 +5366,43 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "nY0_CsGE91w",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The West Point Cadet Who Met George and Vanished in 1966",
+    "topic": "The 1966 disappearance of Richard Colvin Cox, a West Point cadet who walked off campus to meet a mysterious man named \"George,\" vanished into thin air, and whose classified FBI file remained sealed for decades despite a trail of letters sent to his frantic parents from across the country.",
+    "published_at": "2026-12-17",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 419.2,
+        "audio_seconds": 402.8,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 58,
+        "fallback_scenes": 0,
+        "seconds": 233.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "VANISHED FROM WEST POINT"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 23 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "A West Point cadet walked off campus in 1966 to meet a man named George, and vanished from the face of the earth. And the reason why his case remains one of America's most disturbing cold cases involves a secret file that stayed sealed for over fifty years. To understand how a promising young soldier could simply evaporate into thin air, we have to go back to the Hudson Valley in January 1966. Richard Colvin Cox was nineteen years old, an ambitious plebe at the United States Military Academy at West Point. He came from a solid background in Mansfield, Ohio, holding high hopes for an exceptional career in the United States Army."
   }
 ]
