@@ -208,5 +208,11 @@
     "hook": "Tom Clancy's Splinter Cell is broken on modern PCs. Here's the one-click fix.",
     "at": "20261216-0920",
     "buffer_post": "6b2257c49e4990109027c42b"
+  },
+  {
+    "id": "kotor",
+    "hook": "Star Wars: Knights of the Old Republic is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261217-0134",
+    "buffer_post": "6b233c3d9d055cc19db531ed"
   }
 ]
