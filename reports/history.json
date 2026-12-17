@@ -3363,5 +3363,45 @@
         "YT_SEARCH": 1
       }
     }
+  },
+  {
+    "video_id": "40WipT9ILp8",
+    "published_at": "2026-12-10",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "Why the Australian Army Lost a War Against 20,000 Emus",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
+  },
+  {
+    "video_id": "10UI1VHnsJs",
+    "published_at": "2026-12-10",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Eunuch Scribes Who Salvaged Gilgamesh From Nineveh's Ashes",
+    "stats": {
+      "views": 15,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 18.0,
+      "avg_view_percentage": 37.76,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 12,
+        "YT_SEARCH": 3,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]

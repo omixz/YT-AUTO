@@ -39,9 +39,9 @@
     "repaired_private_zeros": 1
   },
   "dark_history:longform": {
-    "samples": 19,
+    "samples": 20,
     "total_score": 222.60000000000002,
-    "avg_score": 11.715789473684211,
+    "avg_score": 11.13,
     "history": [
       {
         "date": "2026-11-28",
@@ -90,14 +90,18 @@
       {
         "date": "2026-12-15",
         "score": 0.0
+      },
+      {
+        "date": "2026-12-17",
+        "score": 0.0
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 5.983333333333333
+        "avg_score": 1.44
       },
       "30d": {
-        "avg_score": 6.766666666666667
+        "avg_score": 6.246153846153846
       }
     },
     "repaired_private_zeros": 1
@@ -447,9 +451,9 @@
     }
   },
   "mythology:shorts": {
-    "samples": 11,
-    "total_score": 674.7,
-    "avg_score": 61.33636363636364,
+    "samples": 12,
+    "total_score": 678.2,
+    "avg_score": 56.51666666666667,
     "history": [
       {
         "date": "2026-11-30",
@@ -486,14 +490,18 @@
       {
         "date": "2026-12-15",
         "score": 11.3
+      },
+      {
+        "date": "2026-12-17",
+        "score": 3.5
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 50.68571428571429
+        "avg_score": 35.21666666666666
       },
       "30d": {
-        "avg_score": 39.53333333333333
+        "avg_score": 35.93
       }
     }
   },
