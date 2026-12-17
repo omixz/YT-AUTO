@@ -5325,5 +5325,42 @@
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
     }
+  },
+  {
+    "video_id": "n_J0LLXCPf8",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "How Prometheus' Stolen Spark Unleashed Pandora's Terror",
+    "topic": "The Night the Sky Rained Fire: How a Single Stolen Spark from Prometheus Caused Zeus to Unleash Pandora's Urn of Absolute Terror",
+    "published_at": "2026-12-17",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 21.4,
+        "audio_seconds": 30.4,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 5,
+        "fallback_scenes": 0,
+        "seconds": 24.3,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE STOLEN SPARK UNLEASHED TERROR"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
