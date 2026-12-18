@@ -220,5 +220,11 @@
     "hook": "Star Wars: Knights of the Old Republic II is broken on modern PCs. Here's the one-click fix.",
     "at": "20261217-2349",
     "buffer_post": "6b24750fc0c7ba1de1630f60"
+  },
+  {
+    "id": "thief-gold",
+    "hook": "Thief Gold is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261218-2352",
+    "buffer_post": "6b25c7349707a66600554679"
   }
 ]
