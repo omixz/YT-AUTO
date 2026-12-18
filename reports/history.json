@@ -3403,5 +3403,46 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "dZVcODRyjhg",
+    "published_at": "2026-12-11",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How a Single Sticking Control Rod Triggered the SL-1 Disaster",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 37.0,
+      "avg_view_percentage": 6.890000000000001,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 1
+      }
+    }
+  },
+  {
+    "video_id": "IwE-6CmRE78",
+    "published_at": "2026-12-11",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The King Who Built His Own Funeral Pyre in 546 BCE",
+    "stats": {
+      "views": 22,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 8.0,
+      "avg_view_percentage": 15.990000000000002,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 20,
+        "YT_SEARCH": 2
+      }
+    }
   }
 ]
