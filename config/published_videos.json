@@ -5404,5 +5404,42 @@
       ]
     },
     "seed": "A West Point cadet walked off campus in 1966 to meet a man named George, and vanished from the face of the earth. And the reason why his case remains one of America's most disturbing cold cases involves a secret file that stayed sealed for over fifty years. To understand how a promising young soldier could simply evaporate into thin air, we have to go back to the Hudson Valley in January 1966. Richard Colvin Cox was nineteen years old, an ambitious plebe at the United States Military Academy at West Point. He came from a solid background in Mansfield, Ohio, holding high hopes for an exceptional career in the United States Army."
+  },
+  {
+    "video_id": "ImujSl0KDt0",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Rome Feared the Caudine Forks Trap in 321 BC",
+    "topic": "The Ghostly Execution of the Roman Legions at the Caudine Forks: Stripped Naked and Forced to Walk Under the Yoke of Humiliation",
+    "published_at": "2026-12-18",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 37.4,
+        "audio_seconds": 51.9,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 26.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "STRIPPED NAKED AND HUMILIATED"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
