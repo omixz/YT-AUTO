@@ -4979,7 +4979,7 @@
     "title": "How Orson Welles Accidentally Sparked a National Panic in 1938",
     "topic": "The 1938 Panic Broadcast of The War of the Worlds: The Night an Entire American Nation Armed Themselves and Fled Their Homes Because of a Fake Radio Invasion",
     "published_at": "2026-12-12",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5007,7 +5007,9 @@
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
     },
-    "seed": "Thousands of Americans packed their cars in 1938 to flee a Martian invasion that was entirely fake. But the true story behind Orson Welles's famous broadcast is much stranger than a simple misunderstanding. To understand how a nation panicked, we have to look at the tense political atmosphere of late October 1938. Europe was trembling on the brink of war, and radio listeners were already thoroughly on edge. Nightly news broadcasts brought terrifying reports of foreign aggression directly into American living rooms."
+    "seed": "Thousands of Americans packed their cars in 1938 to flee a Martian invasion that was entirely fake. But the true story behind Orson Welles's famous broadcast is much stranger than a simple misunderstanding. To understand how a nation panicked, we have to look at the tense political atmosphere of late October 1938. Europe was trembling on the brink of war, and radio listeners were already thoroughly on edge. Nightly news broadcasts brought terrifying reports of foreign aggression directly into American living rooms.",
+    "views": 7,
+    "avg_view_pct": 24.3
   },
   {
     "video_id": "th0OeynRaEY",
@@ -5016,7 +5018,7 @@
     "title": "The Queen Who Marched Through Macedonia With Snakes and Daggers",
     "topic": "The violent palace coup of Queen Olympias in 317 BCE who marched through the halls of Macedonia in religious frenzy to execute her rival Philip Arridaeus and force his queen to hang herself with her own sash",
     "published_at": "2026-12-12",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5041,7 +5043,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 50,
+    "avg_view_pct": 33.2
   },
   {
     "video_id": "eGpvpstkhB0",

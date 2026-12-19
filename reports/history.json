@@ -3444,5 +3444,48 @@
         "YT_SEARCH": 2
       }
     }
+  },
+  {
+    "video_id": "s6RjrzRrD1U",
+    "published_at": "2026-12-12",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "How Orson Welles Accidentally Sparked a National Panic in 1938",
+    "stats": {
+      "views": 7,
+      "minutes_watched": 11.0,
+      "avg_view_duration_s": 134.0,
+      "avg_view_percentage": 24.33,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 4,
+        "SUBSCRIBER": 3,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "th0OeynRaEY",
+    "published_at": "2026-12-12",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Queen Who Marched Through Macedonia With Snakes and Daggers",
+    "stats": {
+      "views": 50,
+      "minutes_watched": 4.0,
+      "avg_view_duration_s": 14.0,
+      "avg_view_percentage": 33.19,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 50,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
