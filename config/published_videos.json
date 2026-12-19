@@ -5524,5 +5524,45 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "gpwmldyawUk",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "How a Wireless Telegram Caught 1910's Most Wanted Murderer",
+    "topic": "The 1910 Deathbed Confession of Hawley Harvey Crippen: How America\u2019s Quietest Homeopath Poisoned His Wife, Sewn Her Remains Inside Her Own Pajamas, and Nearly Escaped Across the Atlantic Using the World's First Wireless Telegram at Sea",
+    "published_at": "2026-12-19",
+    "scored": false,
+    "privacy_status": "private",
+    "passed_quality_gate": false,
+    "quality_gate_reasons": [
+      "rendered video is only 359s (6.0 min), well under this video's own target of 600s (10 min) (expected at least 360s / 6.0 min) - actual TTS pace ran faster than script-generation's word-count estimate assumed"
+    ],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 382.4,
+        "audio_seconds": 356.4,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 71,
+        "fallback_scenes": 0,
+        "seconds": 199.9,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "CAUGHT BY WIRELESS"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "Everything you think you know about how criminals escape across the ocean is completely wrong. And that is just the beginning of one of the most astonishing manhunts in criminal history. In July 1910, a mild-mannered London homeopath named Hawley Harvey Crippen boarded an ocean liner. He was fleeing across the Atlantic with his young lover disguised as his son. He thought he had successfully escaped the long arm of the law after years of quiet domestic strain."
   }
 ]
