@@ -5485,5 +5485,40 @@
       ]
     },
     "seed": "The most expensive art theft in modern history didn't happen in a museum. It happened inside a burning castle in 1945. And the man who locked himself inside with six tons of gold panels simply vanished into thin air. But here is the twist nobody saw coming. To understand this bizarre cold war enigma, we have to travel back to the final chaotic days of World War Two. K\u00f6nigsberg Castle was burning to the ground under heavy artillery fire from advancing Soviet forces. Inside those ancient stone walls lay the legendary Amber Room, a masterpiece crafted entirely of solid amber and gold mosaic panels."
+  },
+  {
+    "video_id": "9u-d9q8V3Ow",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Lone Cipher Clerk Who Burned Singapore's Secret Codes in 1942",
+    "topic": "The lone cipher clerk of Singapore's fallen fortress on February 15, 1942, who spent his final night shredding classified codes in a courtyard bonfire while Japanese artillery shells exploded overhead.",
+    "published_at": "2026-12-19",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 25.7,
+        "audio_seconds": 37.6,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 8,
+        "fallback_scenes": 0,
+        "seconds": 27.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "BURNING THE SECRET CODES"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
