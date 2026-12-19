@@ -226,5 +226,11 @@
     "hook": "Thief Gold is broken on modern PCs. Here's the one-click fix.",
     "at": "20261218-2352",
     "buffer_post": "6b25c7349707a66600554679"
+  },
+  {
+    "id": "thief-2",
+    "hook": "Thief II: The Metal Age is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261219-2324",
+    "buffer_post": "6b271241544619e160cb6c2c"
   }
 ]
