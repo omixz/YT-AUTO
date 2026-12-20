@@ -232,5 +232,11 @@
     "hook": "Thief II: The Metal Age is broken on modern PCs. Here's the one-click fix.",
     "at": "20261219-2324",
     "buffer_post": "6b271241544619e160cb6c2c"
+  },
+  {
+    "id": "deus-ex",
+    "hook": "Deus Ex is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261220-2349",
+    "buffer_post": "6b28696f1ade8fa540d0cc87"
   }
 ]
