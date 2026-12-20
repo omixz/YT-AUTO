@@ -5564,5 +5564,42 @@
       ]
     },
     "seed": "Everything you think you know about how criminals escape across the ocean is completely wrong. And that is just the beginning of one of the most astonishing manhunts in criminal history. In July 1910, a mild-mannered London homeopath named Hawley Harvey Crippen boarded an ocean liner. He was fleeing across the Atlantic with his young lover disguised as his son. He thought he had successfully escaped the long arm of the law after years of quiet domestic strain."
+  },
+  {
+    "video_id": "AcKsXxEUEhA",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Solitary Telegraph Operator Who Stayed Behind at Dunkirk in 1940",
+    "topic": "The solitary telegraph operator of Dunkirk on June 3, 1940, who stayed behind in a shattered railway cabin tapping out the final evacuation coordinates to Dover while German infantry battered down the wooden door.",
+    "published_at": "2026-12-20",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 30.8,
+        "audio_seconds": 37.1,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 29.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE LAST OPERATOR"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 19 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
