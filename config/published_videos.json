@@ -5605,5 +5605,43 @@
         "first sentence is 19 words (aim for 14 or fewer)"
       ]
     }
+  },
+  {
+    "video_id": "ygt4xmdGqdM",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "Why the Sacramento Vampire Left His Front Door Wide Open",
+    "topic": "The 1973 'Vampire of Sacramento' Confession: The Bizarre Moment an FBI Interrogator Realized a Serial Killer Had Left His Front Door Wide Open Because He Believed No One Could Enter Without a Formal Invitation",
+    "published_at": "2026-12-20",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 396.0,
+        "audio_seconds": 438.9,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 53,
+        "fallback_scenes": 0,
+        "seconds": 280.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE OPEN DOOR INVITATION"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 23 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "The front door of a suburban California home was left wide open because a serial killer believed an intruder could not enter uninvited. And that bizarre detail was only the beginning of a terrifying descent into the mind of Richard Chase. In the winter of 1973, Sacramento police were confronted with a wave of violence that defied ordinary criminal motives. Investigators quickly found themselves tracking an entity the media soon dubbed the Vampire of Sacramento. The crimes involved gruesome scenes that left seasoned law enforcement officers searching for answers in horror."
   }
 ]
