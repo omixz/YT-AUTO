@@ -3487,5 +3487,47 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "eGpvpstkhB0",
+    "published_at": "2026-12-13",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "How a Childhood Memory Solved a 1957 Disappearance 50 Years Later",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 34.0,
+      "avg_view_percentage": 7.690000000000001,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 1
+      }
+    }
+  },
+  {
+    "video_id": "1IEFI71oaD0",
+    "published_at": "2026-12-13",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Pope Who Dragged His Dead Enemy Out of the Grave For a Second Trial",
+    "stats": {
+      "views": 69,
+      "minutes_watched": 43.0,
+      "avg_view_duration_s": 118.0,
+      "avg_view_percentage": 282.81,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 68,
+        "YT_SEARCH": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]

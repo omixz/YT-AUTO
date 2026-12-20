@@ -198,50 +198,10 @@
     "repaired_private_zeros": 8
   },
   "unsolved_mysteries:longform": {
-    "samples": 28,
-    "total_score": 516.8000000000001,
-    "avg_score": 18.45714285714286,
+    "samples": 29,
+    "total_score": 516.9000000000001,
+    "avg_score": 17.824137931034485,
     "history": [
-      {
-        "date": "2026-10-26",
-        "score": 6.5
-      },
-      {
-        "date": "2026-10-26",
-        "score": 0.30000000000000004
-      },
-      {
-        "date": "2026-11-07",
-        "score": 50.1
-      },
-      {
-        "date": "2026-11-08",
-        "score": 87.9
-      },
-      {
-        "date": "2026-11-09",
-        "score": 4.3
-      },
-      {
-        "date": "2026-11-10",
-        "score": 6.1
-      },
-      {
-        "date": "2026-11-15",
-        "score": 0.2
-      },
-      {
-        "date": "2026-11-16",
-        "score": 25.1
-      },
-      {
-        "date": "2026-11-18",
-        "score": 0.2
-      },
-      {
-        "date": "2026-11-19",
-        "score": 20.9
-      },
       {
         "date": "2026-11-20",
         "score": 16.4
@@ -261,14 +221,18 @@
       {
         "date": "2026-11-25",
         "score": 2.4
+      },
+      {
+        "date": "2026-12-20",
+        "score": 0.1
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 10.42857142857143
+        "avg_score": 0.1
       },
       "30d": {
-        "avg_score": 16.9
+        "avg_score": 8.666666666666666
       }
     },
     "repaired_private_zeros": 2
@@ -459,9 +423,9 @@
     }
   },
   "mythology:shorts": {
-    "samples": 14,
-    "total_score": 695.4000000000001,
-    "avg_score": 49.67142857142858,
+    "samples": 15,
+    "total_score": 788.3000000000001,
+    "avg_score": 52.553333333333335,
     "history": [
       {
         "date": "2026-11-30",
@@ -510,14 +474,18 @@
       {
         "date": "2026-12-19",
         "score": 13.0
+      },
+      {
+        "date": "2026-12-20",
+        "score": 92.9
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 8.566666666666668
+        "avg_score": 20.614285714285717
       },
       "30d": {
-        "avg_score": 31.375
+        "avg_score": 36.107692307692304
       }
     }
   },
