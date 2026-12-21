@@ -3529,5 +3529,48 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "YRF6Ww9iX2U",
+    "published_at": "2026-12-14",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Girl Who Vanished Into a Vermont Snowstorm in 1946",
+    "stats": {
+      "views": 7,
+      "minutes_watched": 10.0,
+      "avg_view_duration_s": 90.0,
+      "avg_view_percentage": 15.93,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 1,
+      "traffic_sources": {
+        "RELATED_VIDEO": 7,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "3UddvmsX4nI",
+    "published_at": "2026-12-14",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Usurper Who Fell On His Sword in 353 AD",
+    "stats": {
+      "views": 80,
+      "minutes_watched": 6.0,
+      "avg_view_duration_s": 12.0,
+      "avg_view_percentage": 30.04,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 78,
+        "YT_SEARCH": 2,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
