@@ -5643,5 +5643,40 @@
       ]
     },
     "seed": "The front door of a suburban California home was left wide open because a serial killer believed an intruder could not enter uninvited. And that bizarre detail was only the beginning of a terrifying descent into the mind of Richard Chase. In the winter of 1973, Sacramento police were confronted with a wave of violence that defied ordinary criminal motives. Investigators quickly found themselves tracking an entity the media soon dubbed the Vampire of Sacramento. The crimes involved gruesome scenes that left seasoned law enforcement officers searching for answers in horror."
+  },
+  {
+    "video_id": "tFyLPMLHz_Q",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Last Lighthouse Keeper Who Saved Enemy Dreadnoughts in 1915",
+    "topic": "The last lighthouse keeper of the Dardanelles on March 18, 1915, who stayed lit at his coastal post through a blinding naval bombardment to guide crippled Allied dreadnoughts away from the minefields.",
+    "published_at": "2026-12-21",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 33.1,
+        "audio_seconds": 35.4,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 30.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE ENEMY LIGHTHOUSE KEEPER"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
