@@ -5682,5 +5682,43 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "2cMMIp_Chu8",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "Why a Mother Tied Her Three Kids to an Oak Tree in 1938",
+    "topic": "The 1938 'Orphanage Flood' of Black Friday: The Forgotten Night a Mother Tied Her Three Children to a Massive Oak Tree in the Ozarks and Watched a Wall of Water Erase Their Entire Town in Minutes",
+    "published_at": "2026-12-21",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 401.1,
+        "audio_seconds": 387.3,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 54,
+        "fallback_scenes": 0,
+        "seconds": 206.8,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "TIED TO A TREE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 22 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "A mother tied her three children to a massive oak tree as a wall of water erased an Ozark town in minutes. And what made this 1938 tragedy even more chilling was that nobody saw the wall of water coming until it was already at their doorstep. But that is only the beginning of the horror. Before we understand the disaster, we have to look at the isolated Ozark community of Black Friday, where life moved at a quiet, uninterrupted pace. Residents were well used to heavy mountain rains, but November of 1938 brought something entirely unprecedented and lethal to the region. Days of relentless downpours had already saturated the fragile limestone soil, turning every small creek into a rushing torr"
   }
 ]
