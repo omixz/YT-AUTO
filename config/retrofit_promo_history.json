@@ -238,5 +238,11 @@
     "hook": "Deus Ex is broken on modern PCs. Here's the one-click fix.",
     "at": "20261220-2349",
     "buffer_post": "6b28696f1ade8fa540d0cc87"
+  },
+  {
+    "id": "hitman-blood-money",
+    "hook": "Hitman: Blood Money is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261222-0221",
+    "buffer_post": "6b29deb38ce2727aa1145007"
   }
 ]
