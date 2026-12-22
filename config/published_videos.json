@@ -5762,5 +5762,43 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "M7d_Er1jDg4",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Pilot Who Transmitted Coordinates 3 Days After His Death",
+    "topic": "The 1954 'Falling Angel' of Southampton: The Terrifying Final Logbook Entry of a Pilot Who Kept Transmitting Co-ordinates for Three Days After His Plane Crashed Into a Frozen Swamp",
+    "published_at": "2026-12-22",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 746.8,
+        "audio_seconds": 490.4,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 67,
+        "fallback_scenes": 0,
+        "seconds": 276.9,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "TRANSMITTING AFTER DEATH?"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "The pilot died on impact, yet his radio kept transmitting coordinates for three agonizing days. What makes the Southampton swamp crash of nineteen fifty-four terrifying is not just the wreck itself. It is the impossible logbook entries recovered from the frozen cockpit long after the search was called off. Flight Lieutenant Arthur Vance took off on a freezing December morning from the coastal base. His mission was routine reconnaissance over the desolate wetlands near Southampton."
   }
 ]
