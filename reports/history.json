@@ -3572,5 +3572,44 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "5Nk9_AyEpvE",
+    "published_at": "2026-12-15",
+    "niche": "ancient_civilizations",
+    "format": "longform",
+    "title": "The Han Postal Clerk Who Stopped a Xiongnu Ambush",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
+  },
+  {
+    "video_id": "45FecbJeQic",
+    "published_at": "2026-12-15",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Bizarre Posthumous Trial and Burning of John Wycliffe in 1428",
+    "stats": {
+      "views": 21,
+      "minutes_watched": 6.0,
+      "avg_view_duration_s": 53.0,
+      "avg_view_percentage": 119.11,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 13,
+        "YT_SEARCH": 8
+      }
+    }
   }
 ]

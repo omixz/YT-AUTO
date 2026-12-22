@@ -5206,7 +5206,7 @@
     "title": "The Han Postal Clerk Who Stopped a Xiongnu Ambush",
     "topic": "The high-tension ordeal of a Han Dynasty 'Tingzhang' (post-station master) along the Hexi Corridor who had to decipher a faded bamboo slip message during a flash flood warning, knowing a single misread character would send thousands of border troops into an ambush by the Xiongnu.",
     "published_at": "2026-12-15",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5234,7 +5234,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "One single blurred character on a scrap of bamboo nearly triggered an empire-ending border massacre. But that is only half the story, because the ink was running as a flash flood bore down on the garrison. Along the Hexi Corridor, the Han Dynasty relied on a vast relay network of timber and rammed-earth beacon towers. These remote stations were called ting, operated by overworked postal workers known as tingzhang. Zhao Guang was one such tingzhang stationed at the outer edge of the Gobi Desert, far from imperial help."
+    "seed": "One single blurred character on a scrap of bamboo nearly triggered an empire-ending border massacre. But that is only half the story, because the ink was running as a flash flood bore down on the garrison. Along the Hexi Corridor, the Han Dynasty relied on a vast relay network of timber and rammed-earth beacon towers. These remote stations were called ting, operated by overworked postal workers known as tingzhang. Zhao Guang was one such tingzhang stationed at the outer edge of the Gobi Desert, far from imperial help.",
+    "views": 0,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "45FecbJeQic",
@@ -5243,7 +5245,7 @@
     "title": "The Bizarre Posthumous Trial and Burning of John Wycliffe in 1428",
     "topic": "The grisly posthumous trial of John Wycliffe in 1428, where church authorities dug up his bones forty-four years after his death, burned them to fine ash, and scattered them into the River Swift as a final act of eternal spiritual damnation.",
     "published_at": "2026-12-15",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5271,7 +5273,9 @@
         "hook opens with throat-clearing instead of the event itself",
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 21,
+    "avg_view_pct": 119.1
   },
   {
     "video_id": "WC7fh_WpQbQ",
