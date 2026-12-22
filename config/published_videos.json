@@ -5720,5 +5720,43 @@
       ]
     },
     "seed": "A mother tied her three children to a massive oak tree as a wall of water erased an Ozark town in minutes. And what made this 1938 tragedy even more chilling was that nobody saw the wall of water coming until it was already at their doorstep. But that is only the beginning of the horror. Before we understand the disaster, we have to look at the isolated Ozark community of Black Friday, where life moved at a quiet, uninterrupted pace. Residents were well used to heavy mountain rains, but November of 1938 brought something entirely unprecedented and lethal to the region. Days of relentless downpours had already saturated the fragile limestone soil, turning every small creek into a rushing torr"
+  },
+  {
+    "video_id": "PrSNxGxJMB4",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Greek King Who Arrested Death and Cheated Hell Twice",
+    "topic": "The Screaming Stone of Sisyphus: The Terrifying Endless Ascent up a Mountain of Blood and Sweat for the Man Who Chained Death Itself",
+    "published_at": "2026-12-22",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 58.8,
+        "audio_seconds": 34.5,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 35.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "HE CHAINED DEATH"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)",
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
