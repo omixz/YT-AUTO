@@ -5284,7 +5284,7 @@
     "title": "How a Wealthy Heiress Vanished From Fifth Avenue in 1910",
     "topic": "The bizarre 1910 disappearance of wealthy New York socialite Dorothy Arnold, who walked into a busy Fifth Avenue bookstore in broad daylight, told a friend she was heading home to write a novel, and vanished completely into the afternoon crowd without leaving a single trace.",
     "published_at": "2026-12-16",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5312,7 +5312,9 @@
         "first sentence is 23 words (aim for 14 or fewer)"
       ]
     },
-    "seed": "A wealthy twenty-two-year-old socialite walked into a crowded Fifth Avenue bookstore in broad daylight and simply vanished off the face of the Earth. And the most disturbing part of the mystery is not that Dorothy Arnold disappeared, but that her family spent millions to keep the investigation an absolute secret for weeks. To understand how a prominent heiress could vanish from the busiest street in America, we have to go back to a crisp December morning in Manhattan. Dorothy Arnold was born into immense privilege, the daughter of Francis Arnold, a wealthy importer whose fortune afforded her every luxury imaginable. Living in a lavish brownstone on East Seventy-Ninth Street, Dorothy enjoyed "
+    "seed": "A wealthy twenty-two-year-old socialite walked into a crowded Fifth Avenue bookstore in broad daylight and simply vanished off the face of the Earth. And the most disturbing part of the mystery is not that Dorothy Arnold disappeared, but that her family spent millions to keep the investigation an absolute secret for weeks. To understand how a prominent heiress could vanish from the busiest street in America, we have to go back to a crisp December morning in Manhattan. Dorothy Arnold was born into immense privilege, the daughter of Francis Arnold, a wealthy importer whose fortune afforded her every luxury imaginable. Living in a lavish brownstone on East Seventy-Ninth Street, Dorothy enjoyed ",
+    "views": 0,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "wRV0iMWOOc4",
@@ -5321,7 +5323,7 @@
     "title": "Why London Matchgirls Risked Everything in 1888",
     "topic": "The 1888 Matchgirls' Strike: How London's Poisonous White Phosphorus Factory Workers Fought Back Against Jaw Necrosis and Corporate Greed",
     "published_at": "2026-12-16",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5348,7 +5350,9 @@
       "hook_warnings": [
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 14,
+    "avg_view_pct": 23.8
   },
   {
     "video_id": "n_J0LLXCPf8",

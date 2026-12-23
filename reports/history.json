@@ -3611,5 +3611,45 @@
         "YT_SEARCH": 8
       }
     }
+  },
+  {
+    "video_id": "WC7fh_WpQbQ",
+    "published_at": "2026-12-16",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "How a Wealthy Heiress Vanished From Fifth Avenue in 1910",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
+  },
+  {
+    "video_id": "wRV0iMWOOc4",
+    "published_at": "2026-12-16",
+    "niche": "dark_history",
+    "format": "shorts",
+    "title": "Why London Matchgirls Risked Everything in 1888",
+    "stats": {
+      "views": 14,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 10.0,
+      "avg_view_percentage": 23.84,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 14,
+        "NO_LINK_OTHER": 0,
+        "YT_CHANNEL": 0
+      }
+    }
   }
 ]
