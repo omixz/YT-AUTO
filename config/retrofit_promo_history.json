@@ -244,5 +244,11 @@
     "hook": "Hitman: Blood Money is broken on modern PCs. Here's the one-click fix.",
     "at": "20261222-0221",
     "buffer_post": "6b29deb38ce2727aa1145007"
+  },
+  {
+    "id": "swbf2-2005",
+    "hook": "Star Wars: Battlefront II is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261223-0042",
+    "buffer_post": "6b2b18f0a7f3c17585a61691"
   }
 ]
