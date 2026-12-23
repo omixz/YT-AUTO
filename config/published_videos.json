@@ -5800,5 +5800,42 @@
       ]
     },
     "seed": "The pilot died on impact, yet his radio kept transmitting coordinates for three agonizing days. What makes the Southampton swamp crash of nineteen fifty-four terrifying is not just the wreck itself. It is the impossible logbook entries recovered from the frozen cockpit long after the search was called off. Flight Lieutenant Arthur Vance took off on a freezing December morning from the coastal base. His mission was routine reconnaissance over the desolate wetlands near Southampton."
+  },
+  {
+    "video_id": "4NvQSZV2_lo",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Secret Agent Who Hunted Her Nazi Tormentor in Paris",
+    "topic": "How Noor Inayat Khan\u2019s wireless code assistant, Yvonne Rudellat, survived the notorious concentration camps and returned to post-war Paris to face the very Gestapo interrogator who had tortured her.",
+    "published_at": "2026-12-23",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 31.3,
+        "audio_seconds": 32.1,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 22.9,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "SHE FOUND HER TORTURER"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 17 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
