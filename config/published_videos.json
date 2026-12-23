@@ -5841,5 +5841,41 @@
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
     }
+  },
+  {
+    "video_id": "hvzexTSYJXE",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "The Man Who Jumped Into Shark-Infested Waters to Escape Devil's Island",
+    "topic": "The Frozen Prisoner of Devil's Island: The Terrifying Solitary Confinement Escape of Henri Charri\u00e8re That Led Straight Back into Shark-Infested Waters",
+    "published_at": "2026-12-23",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 674.9,
+        "audio_seconds": 428.8,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 66,
+        "fallback_scenes": 0,
+        "seconds": 331.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE 50-FOOT SHARK CLIFF JUMP"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    },
+    "seed": "Henri Charri\u00e8re dove headfirst off a fifty foot cliff straight into shark infested waters. Most men would have died upon impact or been torn apart by predators. But that was only the beginning of one of history's most insane survival stories. Devil's Island was designed to be completely inescapable, a jagged rock outpost off the coast of French Guiana. Surrounded by brutal currents and deadly sharks, the French authorities considered it a one way ticket to a slow death. Henri Charri\u00e8re, nicknamed Papillon for the butterfly tattoo on his chest, refused to accept his fate."
   }
 ]
