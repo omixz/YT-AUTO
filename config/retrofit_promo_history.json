@@ -250,5 +250,11 @@
     "hook": "Star Wars: Battlefront II is broken on modern PCs. Here's the one-click fix.",
     "at": "20261223-0042",
     "buffer_post": "6b2b18f0a7f3c17585a61691"
+  },
+  {
+    "id": "bioshock-2007",
+    "hook": "BioShock (2007) is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261224-0043",
+    "buffer_post": "6b2c6ac2fd474052d291ed06"
   }
 ]
