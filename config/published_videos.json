@@ -5919,5 +5919,41 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "q1YmnypCuO0",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Terrifying Secret Behind the 1962 Alcatraz Prison Break",
+    "topic": "The 1962 disappearance of Frank Morris and the Anglin brothers from Alcatraz, focusing specifically on the terrifying moment guards finally pulled back the prison cell blankets to reveal disturbingly lifelike papier-m\u00e2ch\u00e9 heads staring back at them with painted human hair",
+    "published_at": "2026-12-24",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 397.8,
+        "audio_seconds": 424.2,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 50,
+        "fallback_scenes": 0,
+        "seconds": 299.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THEY LEFT HEADS?"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    },
+    "seed": "Everything you know about the most famous prison escape in American history is completely wrong. At dawn on June eleventh, nineteen sixty-two, prison guards walked the silent tiers of America's most inescapable fortress. But that morning, a terrifying discovery waited behind cell block B. Guard Bill Long approached cell number AZ-fourteen-seven. Inside lay inmate Frank Morris, completely motionless under the heavy grey wool blanket. It was seven-one-five in the morning, past the usual wake-up time. Long shouted an order to rise, but the figure in the bed didn't move an inch. Frustrated, Long struck the steel bars with his heavy iron baton. And that is when the unthinkable happened. The head "
   }
 ]
