@@ -1,8 +1,8 @@
 {
-  "videos": 133,
+  "videos": 134,
   "overall": {
-    "avg_views": 50.7,
-    "avg_view_pct": 35.5
+    "avg_views": 50.4,
+    "avg_view_pct": 35.6
   },
   "by_niche": {
     "ancient_civilizations": {
@@ -21,9 +21,9 @@
       "videos": 11
     },
     "mythology": {
-      "avg_views": 75.5,
-      "avg_view_pct": 82.4,
-      "videos": 25
+      "avg_views": 72.8,
+      "avg_view_pct": 81.2,
+      "videos": 26
     },
     "science_history": {
       "avg_views": 12.0,
@@ -48,9 +48,9 @@
       "videos": 70
     },
     "shorts": {
-      "avg_views": 93.8,
-      "avg_view_pct": 59.0,
-      "videos": 59
+      "avg_views": 92.3,
+      "avg_view_pct": 58.9,
+      "videos": 60
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,16 +65,16 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 61.3,
-      "avg_view_pct": 39.1,
-      "videos": 107
+      "avg_views": 60.8,
+      "avg_view_pct": 39.2,
+      "videos": 108
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 54.8,
-      "avg_view_pct": 39.4,
-      "videos": 84
+      "avg_views": 54.2,
+      "avg_view_pct": 39.5,
+      "videos": 85
     },
     "year": {
       "avg_views": 43.6,
@@ -89,9 +89,9 @@
       "videos": 4
     },
     "statement": {
-      "avg_views": 51.2,
-      "avg_view_pct": 35.8,
-      "videos": 129
+      "avg_views": 50.8,
+      "avg_view_pct": 36.0,
+      "videos": 130
     }
   },
   "by_title_length": {
@@ -101,9 +101,9 @@
       "videos": 97
     },
     "<=50": {
-      "avg_views": 43.5,
-      "avg_view_pct": 22.6,
-      "videos": 21
+      "avg_views": 41.8,
+      "avg_view_pct": 24.0,
+      "videos": 22
     },
     ">70": {
       "avg_views": 38.0,

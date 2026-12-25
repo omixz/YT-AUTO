@@ -3696,5 +3696,27 @@
         "YT_SEARCH": 1
       }
     }
+  },
+  {
+    "video_id": "ImujSl0KDt0",
+    "published_at": "2026-12-18",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why Rome Feared the Caudine Forks Trap in 321 BC",
+    "stats": {
+      "views": 5,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 27.0,
+      "avg_view_percentage": 52.68999999999999,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 4,
+        "YT_SEARCH": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
