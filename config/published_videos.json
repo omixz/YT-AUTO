@@ -5955,5 +5955,42 @@
       "hook_warnings": []
     },
     "seed": "Everything you know about the most famous prison escape in American history is completely wrong. At dawn on June eleventh, nineteen sixty-two, prison guards walked the silent tiers of America's most inescapable fortress. But that morning, a terrifying discovery waited behind cell block B. Guard Bill Long approached cell number AZ-fourteen-seven. Inside lay inmate Frank Morris, completely motionless under the heavy grey wool blanket. It was seven-one-five in the morning, past the usual wake-up time. Long shouted an order to rise, but the figure in the bed didn't move an inch. Frustrated, Long struck the steel bars with his heavy iron baton. And that is when the unthinkable happened. The head "
+  },
+  {
+    "video_id": "qRcR3w_o6FM",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Double Agent Who Blinded Allied Intelligence on Christmas Eve 1944",
+    "topic": "The tense Christmas Eve blackout in 1944 when Belgian double agent Christiaan Lindemans deliberately misdirected Allied intelligence by leaking a fake German counter-offensive route, giving the advancing Wehrmacht Panzer divisions a fatal 12-hour blind spot in the Ardennes forest.",
+    "published_at": "2026-12-25",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 35.0,
+        "audio_seconds": 39.9,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 8,
+        "fallback_scenes": 0,
+        "seconds": 26.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE CHRISTMAS EVE BETRAYAL"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 18 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
