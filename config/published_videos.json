@@ -5994,5 +5994,43 @@
         "first sentence is 18 words (aim for 14 or fewer)"
       ]
     }
+  },
+  {
+    "video_id": "4O-3g-kfoF8",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Unsolved 1982 Chicago Tylenol Murders and Safety Legacy",
+    "topic": "The 1982 Chicago Tylenol murders, focusing on the horrifying split second an unsuspecting mother picked up a single extra-strength capsule from a pharmacy shelf, unaware it contained enough potassium cyanide to kill within minutes",
+    "published_at": "2026-12-25",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 457.0,
+        "audio_seconds": 503.3,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 41,
+        "fallback_scenes": 0,
+        "seconds": 383.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE POISON PILL"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "A single extra-strength capsule on a pharmacy shelf contained enough potassium cyanide to kill within minutes. And the terrifying truth is that nobody ever paid for putting it there. But that is only the beginning of a nightmare that changed everyday life forever. It started in late September 1982, in the quiet suburbs of Chicago, Illinois, during an ordinary autumn week. Families went about their daily routines unaware that a silent shadow was moving through local stores. Twelve-year-old Mary Kellerman woke up with a minor sore throat and standard cold symptoms before school. Her concerned parents gave her a single capsule of Extra-Strength Tylenol to help her sleep off the fever. Within mi"
   }
 ]
