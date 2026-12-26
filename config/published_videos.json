@@ -6032,5 +6032,40 @@
       ]
     },
     "seed": "A single extra-strength capsule on a pharmacy shelf contained enough potassium cyanide to kill within minutes. And the terrifying truth is that nobody ever paid for putting it there. But that is only the beginning of a nightmare that changed everyday life forever. It started in late September 1982, in the quiet suburbs of Chicago, Illinois, during an ordinary autumn week. Families went about their daily routines unaware that a silent shadow was moving through local stores. Twelve-year-old Mary Kellerman woke up with a minor sore throat and standard cold symptoms before school. Her concerned parents gave her a single capsule of Extra-Strength Tylenol to help her sleep off the fever. Within mi"
+  },
+  {
+    "video_id": "WX4Eha3nPaM",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Mystery About Hope Inside Pandora's Jar",
+    "topic": "The Terrifying Aftermath of Pandora's Jar: How Epimetheus Watched the Final, Trapped Spirit of Hope Desperately Scratch at the Lid While Humanity Burned Below",
+    "published_at": "2026-12-26",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 31.0,
+        "audio_seconds": 37.2,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 30.2,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "HOPE WAS A TRAP"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
