@@ -268,5 +268,11 @@
     "hook": "Mirror's Edge is broken on modern PCs. Here's the one-click fix.",
     "at": "20261226-0030",
     "buffer_post": "6b2f0ac51190b2fe84cee2d7"
+  },
+  {
+    "id": "cod2",
+    "hook": "Call of Duty 2 is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261226-2358",
+    "buffer_post": "6b3054adb240e18b872b716e"
   }
 ]
