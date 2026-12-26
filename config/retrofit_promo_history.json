@@ -262,5 +262,11 @@
     "hook": "Prince of Persia is broken on modern PCs. Here's the one-click fix.",
     "at": "20261225-0038",
     "buffer_post": "6b2dbaef6a8dfd2bf791380a"
+  },
+  {
+    "id": "mirrors-edge",
+    "hook": "Mirror's Edge is broken on modern PCs. Here's the one-click fix.",
+    "at": "20261226-0030",
+    "buffer_post": "6b2f0ac51190b2fe84cee2d7"
   }
 ]
