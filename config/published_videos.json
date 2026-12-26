@@ -5520,7 +5520,7 @@
     "title": "The Lone Cipher Clerk Who Burned Singapore's Secret Codes in 1942",
     "topic": "The lone cipher clerk of Singapore's fallen fortress on February 15, 1942, who spent his final night shredding classified codes in a courtyard bonfire while Japanese artillery shells exploded overhead.",
     "published_at": "2026-12-19",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5546,7 +5546,9 @@
       },
       "tiktok_post_id": null,
       "hook_warnings": []
-    }
+    },
+    "views": 15,
+    "avg_view_pct": 184.8
   },
   {
     "video_id": "gpwmldyawUk",

@@ -1,8 +1,8 @@
 {
-  "videos": 134,
+  "videos": 135,
   "overall": {
-    "avg_views": 50.4,
-    "avg_view_pct": 35.6
+    "avg_views": 50.1,
+    "avg_view_pct": 36.8
   },
   "by_niche": {
     "ancient_civilizations": {
@@ -36,9 +36,9 @@
       "videos": 46
     },
     "world_wars": {
-      "avg_views": 149.0,
-      "avg_view_pct": 32.6,
-      "videos": 18
+      "avg_views": 141.9,
+      "avg_view_pct": 40.6,
+      "videos": 19
     }
   },
   "by_format": {
@@ -48,9 +48,9 @@
       "videos": 70
     },
     "shorts": {
-      "avg_views": 92.3,
-      "avg_view_pct": 58.9,
-      "videos": 60
+      "avg_views": 91.1,
+      "avg_view_pct": 61.0,
+      "videos": 61
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,9 +65,9 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 60.8,
-      "avg_view_pct": 39.2,
-      "videos": 108
+      "avg_views": 60.4,
+      "avg_view_pct": 40.6,
+      "videos": 109
     }
   },
   "by_title_has_year": {
@@ -77,9 +77,9 @@
       "videos": 85
     },
     "year": {
-      "avg_views": 43.6,
-      "avg_view_pct": 28.9,
-      "videos": 49
+      "avg_views": 43.1,
+      "avg_view_pct": 32.0,
+      "videos": 50
     }
   },
   "by_title_is_question": {
@@ -89,16 +89,16 @@
       "videos": 4
     },
     "statement": {
-      "avg_views": 50.8,
-      "avg_view_pct": 36.0,
-      "videos": 130
+      "avg_views": 50.5,
+      "avg_view_pct": 37.1,
+      "videos": 131
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 54.2,
-      "avg_view_pct": 37.4,
-      "videos": 97
+      "avg_views": 53.8,
+      "avg_view_pct": 38.9,
+      "videos": 98
     },
     "<=50": {
       "avg_views": 41.8,

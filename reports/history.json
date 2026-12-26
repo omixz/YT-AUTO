@@ -3718,5 +3718,26 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "9u-d9q8V3Ow",
+    "published_at": "2026-12-19",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Lone Cipher Clerk Who Burned Singapore's Secret Codes in 1942",
+    "stats": {
+      "views": 15,
+      "minutes_watched": 10.0,
+      "avg_view_duration_s": 70.0,
+      "avg_view_percentage": 184.81,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 13,
+        "YT_SEARCH": 2
+      }
+    }
   }
 ]
