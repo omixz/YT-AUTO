@@ -6148,5 +6148,43 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "hqVBwNTBFk4",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "Why Siberia's 80 Million Fallen Trees Defied Science",
+    "topic": "The 1908 Tunguska explosion in Siberia, focusing on the vivid, terrifying moment a remote reindeer herder was blasted out of his chair by a mysterious shockwave that flattened 80 million trees without leaving a single crater",
+    "published_at": "2026-12-27",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 517.9,
+        "audio_seconds": 407.1,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 66,
+        "fallback_scenes": 0,
+        "seconds": 282.6,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "NO CRATER FOUND"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 21 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "An invisible hammer slammed into the Siberian wilderness in nineteen hundred and eight, flattening eighty million trees in a single heartbeat. But here is the twist that baffled generations. Despite the cataclysmic destruction, absolutely no impact crater was ever found. To understand how something so devastating could leave zero physical trace, we have to travel back to the morning of June thirtieth. Far from any major city, the remote Podkamennaya Tunguska river basin was home only to nomadic indigenous groups. Among them was Sergei, a local reindeer herder sitting quietly outside his remote trading post."
   }
 ]
