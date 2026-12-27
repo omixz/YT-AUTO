@@ -3739,5 +3739,46 @@
         "YT_SEARCH": 2
       }
     }
+  },
+  {
+    "video_id": "AcKsXxEUEhA",
+    "published_at": "2026-12-20",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Solitary Telegraph Operator Who Stayed Behind at Dunkirk in 1940",
+    "stats": {
+      "views": 104,
+      "minutes_watched": 16.0,
+      "avg_view_duration_s": 16.0,
+      "avg_view_percentage": 42.42,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 97,
+        "YT_SEARCH": 5,
+        "YT_OTHER_PAGE": 2,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "ygt4xmdGqdM",
+    "published_at": "2026-12-20",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "Why the Sacramento Vampire Left His Front Door Wide Open",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {}
+    }
   }
 ]

@@ -5597,7 +5597,7 @@
     "title": "The Solitary Telegraph Operator Who Stayed Behind at Dunkirk in 1940",
     "topic": "The solitary telegraph operator of Dunkirk on June 3, 1940, who stayed behind in a shattered railway cabin tapping out the final evacuation coordinates to Dover while German infantry battered down the wooden door.",
     "published_at": "2026-12-20",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5625,7 +5625,9 @@
       "hook_warnings": [
         "first sentence is 19 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 104,
+    "avg_view_pct": 42.4
   },
   {
     "video_id": "ygt4xmdGqdM",
@@ -5634,7 +5636,7 @@
     "title": "Why the Sacramento Vampire Left His Front Door Wide Open",
     "topic": "The 1973 'Vampire of Sacramento' Confession: The Bizarre Moment an FBI Interrogator Realized a Serial Killer Had Left His Front Door Wide Open Because He Believed No One Could Enter Without a Formal Invitation",
     "published_at": "2026-12-20",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5663,7 +5665,9 @@
         "first sentence is 23 words (aim for 14 or fewer)"
       ]
     },
-    "seed": "The front door of a suburban California home was left wide open because a serial killer believed an intruder could not enter uninvited. And that bizarre detail was only the beginning of a terrifying descent into the mind of Richard Chase. In the winter of 1973, Sacramento police were confronted with a wave of violence that defied ordinary criminal motives. Investigators quickly found themselves tracking an entity the media soon dubbed the Vampire of Sacramento. The crimes involved gruesome scenes that left seasoned law enforcement officers searching for answers in horror."
+    "seed": "The front door of a suburban California home was left wide open because a serial killer believed an intruder could not enter uninvited. And that bizarre detail was only the beginning of a terrifying descent into the mind of Richard Chase. In the winter of 1973, Sacramento police were confronted with a wave of violence that defied ordinary criminal motives. Investigators quickly found themselves tracking an entity the media soon dubbed the Vampire of Sacramento. The crimes involved gruesome scenes that left seasoned law enforcement officers searching for answers in horror.",
+    "views": 0,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "tFyLPMLHz_Q",
