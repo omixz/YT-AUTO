@@ -6107,5 +6107,42 @@
       ]
     },
     "seed": "A howling storm masked the footsteps outside, and a single handwritten note left on the nursery sill changed American history forever. But that is only the beginning of a twisted trail of greed, fake intermediaries, and a botched investigation that stunned the world. On the evening of March first, nineteen thirty-two, the nation's most famous baby vanished from his second-story crib in Hopewell, New Jersey. Charles Lindbergh, the legendary aviator who had flown solo across the Atlantic just five years prior, was downstairs when it happened. His wife, Anne Morrow Lindbergh, was resting upstairs, unaware that the quiet evening was about to shatter into an absolute nightmare."
+  },
+  {
+    "video_id": "oY0naXdFPME",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "How Hephaestus Trapped Aphrodite and Ares in an Invisible Net",
+    "topic": "The Fatal Jealousy of Hephaestus: How the Lame God Forged an Invisible, Unbreakable Net to Trap His Wife Aphrodite and Ares Naked in Bed Before the Entire Assembly of Olympus",
+    "published_at": "2026-12-27",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 66.5,
+        "audio_seconds": 51.8,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 52.4,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "CAUGHT IN BED"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
