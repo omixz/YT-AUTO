@@ -202,9 +202,9 @@
     "repaired_private_zeros": 8
   },
   "unsolved_mysteries:longform": {
-    "samples": 33,
-    "total_score": 604.2000000000002,
-    "avg_score": 18.309090909090912,
+    "samples": 34,
+    "total_score": 604.3000000000002,
+    "avg_score": 17.773529411764713,
     "history": [
       {
         "date": "2026-12-20",
@@ -225,6 +225,10 @@
       {
         "date": "2026-12-27",
         "score": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "score": 0.1
       }
     ],
     "windows": {
@@ -232,7 +236,7 @@
         "avg_score": 17.48
       },
       "30d": {
-        "avg_score": 17.48
+        "avg_score": 14.583333333333334
       }
     },
     "repaired_private_zeros": 2
@@ -376,9 +380,9 @@
     }
   },
   "world_wars:shorts": {
-    "samples": 14,
-    "total_score": 703.5999999999999,
-    "avg_score": 50.25714285714285,
+    "samples": 15,
+    "total_score": 703.6999999999999,
+    "avg_score": 46.91333333333333,
     "history": [
       {
         "date": "2026-11-28",
@@ -411,14 +415,18 @@
       {
         "date": "2026-12-27",
         "score": 42.4
+      },
+      {
+        "date": "2026-12-28",
+        "score": 0.1
       }
     ],
     "windows": {
       "7d": {
-        "avg_score": 31.95
+        "avg_score": 21.333333333333332
       },
       "30d": {
-        "avg_score": 17.4375
+        "avg_score": 15.511111111111111
       }
     }
   },

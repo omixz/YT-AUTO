@@ -3780,5 +3780,46 @@
       "subscribers_gained": 0,
       "traffic_sources": {}
     }
+  },
+  {
+    "video_id": "tFyLPMLHz_Q",
+    "published_at": "2026-12-21",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Last Lighthouse Keeper Who Saved Enemy Dreadnoughts in 1915",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 9.0,
+      "avg_view_percentage": 26.919999999999998,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 1
+      }
+    }
+  },
+  {
+    "video_id": "2cMMIp_Chu8",
+    "published_at": "2026-12-21",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "Why a Mother Tied Her Three Kids to an Oak Tree in 1938",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
