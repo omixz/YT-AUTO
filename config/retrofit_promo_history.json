@@ -274,5 +274,11 @@
     "hook": "Call of Duty 2 is broken on modern PCs. Here's the one-click fix.",
     "at": "20261226-2358",
     "buffer_post": "6b3054adb240e18b872b716e"
+  },
+  {
+    "id": "max-payne",
+    "hook": "Still playing Max Payne on Windows 11? Watch this.",
+    "at": "20261228-0012",
+    "buffer_post": "6b31a95e7b4f623d92acfaed"
   }
 ]
