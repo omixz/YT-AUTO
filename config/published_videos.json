@@ -6227,5 +6227,43 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "jccptmfN8J0",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Unsolved 1947 Mystery That Terrified Los Angeles",
+    "topic": "The 1947 Black Dahlia murder, focusing on the haunting moment a morning dog walker pulled back a patch of damp grass in a vacant Los Angeles lot and made a grisly, cinematic discovery that paralyzed a city",
+    "published_at": "2026-12-28",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 579.4,
+        "audio_seconds": 400.8,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 43,
+        "fallback_scenes": 0,
+        "seconds": 161.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE GRISLY DISCOVERY IN LOS ANGELES"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 20 words (aim for 14 or fewer)"
+      ]
+    },
+    "seed": "A morning dog walker in 1947 Los Angeles pulled back a patch of damp grass and stared into a nightmare. What Betty Bersinger and her three year old daughter found in that empty Leimert Park lot was beyond comprehension. At first Betty thought she was looking at a discarded mannequin tossed carelessly into the weeds. The horrifying truth set in instantly when she realized it was the mutilated body of a young woman. Betty fled the vacant lot and flagged down a passing delivery truck driver to call the police."
   }
 ]
