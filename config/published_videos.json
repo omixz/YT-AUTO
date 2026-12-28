@@ -6186,5 +6186,42 @@
       ]
     },
     "seed": "An invisible hammer slammed into the Siberian wilderness in nineteen hundred and eight, flattening eighty million trees in a single heartbeat. But here is the twist that baffled generations. Despite the cataclysmic destruction, absolutely no impact crater was ever found. To understand how something so devastating could leave zero physical trace, we have to travel back to the morning of June thirtieth. Far from any major city, the remote Podkamennaya Tunguska river basin was home only to nomadic indigenous groups. Among them was Sergei, a local reindeer herder sitting quietly outside his remote trading post."
+  },
+  {
+    "video_id": "uvMb_EBrzIc",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "How the Singing Skull of Orpheus Wailed Until Silenced",
+    "topic": "The Bloody Betrayal of Orpheus's Head: How the Singing Skull of the Slain Musician Was Washed Ashore on Lesbos, Continuing to Prophesy and Wail Until a Furious Apollo Silenced It Forever",
+    "published_at": "2026-12-28",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 24.7,
+        "audio_seconds": 47.1,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 9,
+        "fallback_scenes": 0,
+        "seconds": 42.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE SINGING SKULL THAT TERRIFIED APPOLLO"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
