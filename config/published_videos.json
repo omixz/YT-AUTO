@@ -6265,5 +6265,40 @@
       ]
     },
     "seed": "A morning dog walker in 1947 Los Angeles pulled back a patch of damp grass and stared into a nightmare. What Betty Bersinger and her three year old daughter found in that empty Leimert Park lot was beyond comprehension. At first Betty thought she was looking at a discarded mannequin tossed carelessly into the weeds. The horrifying truth set in instantly when she realized it was the mutilated body of a young woman. Betty fled the vacant lot and flagged down a passing delivery truck driver to call the police."
+  },
+  {
+    "video_id": "WVPFmeuQtT0",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Viking King Who Hanged His Own Sons to Buy Victory from Odin",
+    "topic": "The Brutal Sacrifice of the First Viking King's Sons: Why Anund G\u00e5rdarike Hanged His Own Children to Buy Victory from Odin",
+    "published_at": "2026-12-29",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 25.7,
+        "audio_seconds": 29.9,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 34.9,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "HANGING HIS OWN SONS"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
