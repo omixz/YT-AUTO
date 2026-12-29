@@ -6304,5 +6304,41 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "uFZPPvKGFhM",
+    "niche": "world_wars",
+    "format": "longform",
+    "title": "How a Fake Telegram Doomed the Romanovs in a Basement",
+    "topic": "The forged telegram that doomed the Romanovs: How a single fabricated wire in 1918 convinced Bolshevik guards that a rescue squad was seconds away, triggering the hurried, brutal execution of the entire Russian imperial family in a basement.",
+    "published_at": "2026-12-29",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 694.4,
+        "audio_seconds": 429.6,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 62,
+        "fallback_scenes": 0,
+        "seconds": 236.0,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE FAKE TELEGRAM THAT KILLED THE TSAR"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    },
+    "seed": "The Romanov dynasty did not fall to a revolution. It was murdered in a basement because of a lie on a single piece of paper. On July seventeenth, nineteen eighteen, the former Tsar Nicholas and his family were locked away in a guarded house in Yekaterinburg. But that was only half the story, because what happened next was worse than anyone expected. The Ural Soviet guards were deeply nervous. Rumours swirled constantly that White Army troops were closing in on the city to rescue the imperial prisoners. Every passing train and distant rumble of thunder sounded like an advancing cavalry unit. The guards knew if the Romanovs escaped, the revolution would collapse. And that is when the mysteriou"
   }
 ]
