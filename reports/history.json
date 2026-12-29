@@ -3821,5 +3821,48 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "PrSNxGxJMB4",
+    "published_at": "2026-12-22",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "The Greek King Who Arrested Death and Cheated Hell Twice",
+    "stats": {
+      "views": 13,
+      "minutes_watched": 1.0,
+      "avg_view_duration_s": 12.0,
+      "avg_view_percentage": 34.41,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 7,
+        "YT_SEARCH": 5,
+        "YT_OTHER_PAGE": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
+  },
+  {
+    "video_id": "M7d_Er1jDg4",
+    "published_at": "2026-12-22",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Pilot Who Transmitted Coordinates 3 Days After His Death",
+    "stats": {
+      "views": 0,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
