@@ -6340,5 +6340,40 @@
       "hook_warnings": []
     },
     "seed": "The Romanov dynasty did not fall to a revolution. It was murdered in a basement because of a lie on a single piece of paper. On July seventeenth, nineteen eighteen, the former Tsar Nicholas and his family were locked away in a guarded house in Yekaterinburg. But that was only half the story, because what happened next was worse than anyone expected. The Ural Soviet guards were deeply nervous. Rumours swirled constantly that White Army troops were closing in on the city to rescue the imperial prisoners. Every passing train and distant rumble of thunder sounded like an advancing cavalry unit. The guards knew if the Romanovs escaped, the revolution would collapse. And that is when the mysteriou"
+  },
+  {
+    "video_id": "fsJVclgj2sI",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "How Octavian Dragged Cleopatra's Sister Out of Sanctuary to Die",
+    "topic": "The Final, Desperate Hours of Cleopatra's Sister: How Octavian Dragged Princess Arsinoe Out of Sanctuary to Be Murdered on the Steps of Artemis",
+    "published_at": "2026-12-30",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 49.3,
+        "audio_seconds": 33.7,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 7,
+        "fallback_scenes": 0,
+        "seconds": 30.9,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "DRAGGED FROM THE TEMPLE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": []
+    }
   }
 ]
