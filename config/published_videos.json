@@ -5833,7 +5833,7 @@
     "title": "The Secret Agent Who Hunted Her Nazi Tormentor in Paris",
     "topic": "How Noor Inayat Khan\u2019s wireless code assistant, Yvonne Rudellat, survived the notorious concentration camps and returned to post-war Paris to face the very Gestapo interrogator who had tortured her.",
     "published_at": "2026-12-23",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5861,7 +5861,9 @@
       "hook_warnings": [
         "first sentence is 17 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 63,
+    "avg_view_pct": 38.1
   },
   {
     "video_id": "hvzexTSYJXE",
@@ -5870,7 +5872,7 @@
     "title": "The Man Who Jumped Into Shark-Infested Waters to Escape Devil's Island",
     "topic": "The Frozen Prisoner of Devil's Island: The Terrifying Solitary Confinement Escape of Henri Charri\u00e8re That Led Straight Back into Shark-Infested Waters",
     "published_at": "2026-12-23",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5897,7 +5899,9 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     },
-    "seed": "Henri Charri\u00e8re dove headfirst off a fifty foot cliff straight into shark infested waters. Most men would have died upon impact or been torn apart by predators. But that was only the beginning of one of history's most insane survival stories. Devil's Island was designed to be completely inescapable, a jagged rock outpost off the coast of French Guiana. Surrounded by brutal currents and deadly sharks, the French authorities considered it a one way ticket to a slow death. Henri Charri\u00e8re, nicknamed Papillon for the butterfly tattoo on his chest, refused to accept his fate."
+    "seed": "Henri Charri\u00e8re dove headfirst off a fifty foot cliff straight into shark infested waters. Most men would have died upon impact or been torn apart by predators. But that was only the beginning of one of history's most insane survival stories. Devil's Island was designed to be completely inescapable, a jagged rock outpost off the coast of French Guiana. Surrounded by brutal currents and deadly sharks, the French authorities considered it a one way ticket to a slow death. Henri Charri\u00e8re, nicknamed Papillon for the butterfly tattoo on his chest, refused to accept his fate.",
+    "views": 1,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "uV4RDiXde4Y",

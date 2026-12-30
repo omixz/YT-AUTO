@@ -3864,5 +3864,48 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "4NvQSZV2_lo",
+    "published_at": "2026-12-23",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Secret Agent Who Hunted Her Nazi Tormentor in Paris",
+    "stats": {
+      "views": 63,
+      "minutes_watched": 6.0,
+      "avg_view_duration_s": 12.0,
+      "avg_view_percentage": 38.11,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SHORTS": 62,
+        "YT_SEARCH": 1,
+        "YT_OTHER_PAGE": 0
+      }
+    }
+  },
+  {
+    "video_id": "hvzexTSYJXE",
+    "published_at": "2026-12-23",
+    "niche": "dark_history",
+    "format": "longform",
+    "title": "The Man Who Jumped Into Shark-Infested Waters to Escape Devil's Island",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "SUBSCRIBER": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]
