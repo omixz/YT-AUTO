@@ -6379,5 +6379,42 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "h0URVAWijKw",
+    "niche": "mythology",
+    "format": "shorts",
+    "title": "Why the Vestal Virgins Secretly Abandoned Ancient Rome",
+    "topic": "The Secret Night the Vestal Virgins Abandoned Rome: How the Sacred Fire Went Out and Triggered a City-Wide Panic of Impending Doom",
+    "published_at": "2026-12-31",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 30.0,
+        "audio_seconds": 30.8,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 6,
+        "fallback_scenes": 0,
+        "seconds": 27.2,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE FIRE WENT OUT"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    }
   }
 ]
