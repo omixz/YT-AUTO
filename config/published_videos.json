@@ -6420,5 +6420,43 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     }
+  },
+  {
+    "video_id": "EN7cv-2Lmy8",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "What Was the Mysterious Tapping on Pisces III in 1992?",
+    "topic": "The 1992 \"Last Transmission\" of the Deep Sea Submersible Pisces III: The harrowing final 30 minutes of audio where two trapped engineers on the ocean floor heard an rhythmic, metallic tapping on their hull from the outside\u2014in a part of the Atlantic where no human craft had ever dived before.",
+    "published_at": "2026-12-31",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 296.1,
+        "audio_seconds": 532.5,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 55,
+        "fallback_scenes": 0,
+        "seconds": 221.1,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "SOMETHING KNOCKED ON THEIR HULL"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "Everything you think you know about the deep ocean is completely wrong. And the reason why will change how you see the deep sea forever. In 1992, two engineers trapped inside the submersible Pisces III heard something knocking on their hull from the outside. But that is not even the strangest part of the story, because what happened next defies all logic. The sound was coming from a depth where no human craft had ever dived before. To understand how terrifying those final thirty minutes were, we have to look back at how the dive began. Pisces III was built for deep-sea exploration, but nobody expected it to face an anomaly like this. As the craft descended thousands of feet into the Atlantic"
   }
 ]
