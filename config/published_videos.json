@@ -5910,7 +5910,7 @@
     "title": "The 21-Year-Old Courier Who Smuggled D-Day Plans in Her Shoe",
     "topic": "The daring escape of French resistance courier H\u00e9l\u00e8ne Viannay, who smuggled microfilm containing the blueprints of Atlantic Wall defenses out of occupied Paris inside the hollowed-out wooden heel of her winter boot while sitting across from a Gestapo officer on a crowded night train.",
     "published_at": "2026-12-24",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5938,7 +5938,9 @@
       "hook_warnings": [
         "first sentence names nothing specific (no person/place/number)"
       ]
-    }
+    },
+    "views": 3,
+    "avg_view_pct": 0.0
   },
   {
     "video_id": "q1YmnypCuO0",
@@ -5947,7 +5949,7 @@
     "title": "The Terrifying Secret Behind the 1962 Alcatraz Prison Break",
     "topic": "The 1962 disappearance of Frank Morris and the Anglin brothers from Alcatraz, focusing specifically on the terrifying moment guards finally pulled back the prison cell blankets to reveal disturbingly lifelike papier-m\u00e2ch\u00e9 heads staring back at them with painted human hair",
     "published_at": "2026-12-24",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -5974,7 +5976,9 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     },
-    "seed": "Everything you know about the most famous prison escape in American history is completely wrong. At dawn on June eleventh, nineteen sixty-two, prison guards walked the silent tiers of America's most inescapable fortress. But that morning, a terrifying discovery waited behind cell block B. Guard Bill Long approached cell number AZ-fourteen-seven. Inside lay inmate Frank Morris, completely motionless under the heavy grey wool blanket. It was seven-one-five in the morning, past the usual wake-up time. Long shouted an order to rise, but the figure in the bed didn't move an inch. Frustrated, Long struck the steel bars with his heavy iron baton. And that is when the unthinkable happened. The head "
+    "seed": "Everything you know about the most famous prison escape in American history is completely wrong. At dawn on June eleventh, nineteen sixty-two, prison guards walked the silent tiers of America's most inescapable fortress. But that morning, a terrifying discovery waited behind cell block B. Guard Bill Long approached cell number AZ-fourteen-seven. Inside lay inmate Frank Morris, completely motionless under the heavy grey wool blanket. It was seven-one-five in the morning, past the usual wake-up time. Long shouted an order to rise, but the figure in the bed didn't move an inch. Frustrated, Long struck the steel bars with his heavy iron baton. And that is when the unthinkable happened. The head ",
+    "views": 26,
+    "avg_view_pct": 15.9
   },
   {
     "video_id": "qRcR3w_o6FM",
