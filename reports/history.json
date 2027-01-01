@@ -3952,5 +3952,46 @@
         "NO_LINK_OTHER": 0
       }
     }
+  },
+  {
+    "video_id": "qRcR3w_o6FM",
+    "published_at": "2026-12-25",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Double Agent Who Blinded Allied Intelligence on Christmas Eve 1944",
+    "stats": {
+      "views": 3,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 19.0,
+      "avg_view_percentage": 48.87,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "YT_SEARCH": 3
+      }
+    }
+  },
+  {
+    "video_id": "4O-3g-kfoF8",
+    "published_at": "2026-12-25",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Unsolved 1982 Chicago Tylenol Murders and Safety Legacy",
+    "stats": {
+      "views": 1,
+      "minutes_watched": 0.0,
+      "avg_view_duration_s": 6.0,
+      "avg_view_percentage": 1.29,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribers_gained": 0,
+      "traffic_sources": {
+        "RELATED_VIDEO": 1,
+        "NO_LINK_OTHER": 0
+      }
+    }
   }
 ]

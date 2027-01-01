@@ -5627,7 +5627,8 @@
       ]
     },
     "views": 104,
-    "avg_view_pct": 42.4
+    "avg_view_pct": 42.4,
+    "followups_queued": "2027-01-01"
   },
   {
     "video_id": "ygt4xmdGqdM",
@@ -5987,7 +5988,7 @@
     "title": "The Double Agent Who Blinded Allied Intelligence on Christmas Eve 1944",
     "topic": "The tense Christmas Eve blackout in 1944 when Belgian double agent Christiaan Lindemans deliberately misdirected Allied intelligence by leaking a fake German counter-offensive route, giving the advancing Wehrmacht Panzer divisions a fatal 12-hour blind spot in the Ardennes forest.",
     "published_at": "2026-12-25",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -6015,7 +6016,9 @@
       "hook_warnings": [
         "first sentence is 18 words (aim for 14 or fewer)"
       ]
-    }
+    },
+    "views": 3,
+    "avg_view_pct": 48.9
   },
   {
     "video_id": "4O-3g-kfoF8",
@@ -6024,7 +6027,7 @@
     "title": "The Unsolved 1982 Chicago Tylenol Murders and Safety Legacy",
     "topic": "The 1982 Chicago Tylenol murders, focusing on the horrifying split second an unsuspecting mother picked up a single extra-strength capsule from a pharmacy shelf, unaware it contained enough potassium cyanide to kill within minutes",
     "published_at": "2026-12-25",
-    "scored": false,
+    "scored": true,
     "privacy_status": "public",
     "passed_quality_gate": true,
     "quality_gate_reasons": [],
@@ -6053,7 +6056,9 @@
         "first sentence names nothing specific (no person/place/number)"
       ]
     },
-    "seed": "A single extra-strength capsule on a pharmacy shelf contained enough potassium cyanide to kill within minutes. And the terrifying truth is that nobody ever paid for putting it there. But that is only the beginning of a nightmare that changed everyday life forever. It started in late September 1982, in the quiet suburbs of Chicago, Illinois, during an ordinary autumn week. Families went about their daily routines unaware that a silent shadow was moving through local stores. Twelve-year-old Mary Kellerman woke up with a minor sore throat and standard cold symptoms before school. Her concerned parents gave her a single capsule of Extra-Strength Tylenol to help her sleep off the fever. Within mi"
+    "seed": "A single extra-strength capsule on a pharmacy shelf contained enough potassium cyanide to kill within minutes. And the terrifying truth is that nobody ever paid for putting it there. But that is only the beginning of a nightmare that changed everyday life forever. It started in late September 1982, in the quiet suburbs of Chicago, Illinois, during an ordinary autumn week. Families went about their daily routines unaware that a silent shadow was moving through local stores. Twelve-year-old Mary Kellerman woke up with a minor sore throat and standard cold symptoms before school. Her concerned parents gave her a single capsule of Extra-Strength Tylenol to help her sleep off the fever. Within mi",
+    "views": 1,
+    "avg_view_pct": 1.3
   },
   {
     "video_id": "WX4Eha3nPaM",
