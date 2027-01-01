@@ -6498,5 +6498,46 @@
       "tiktok_post_id": null,
       "hook_warnings": []
     }
+  },
+  {
+    "video_id": "8Vn6-HxvjG4",
+    "niche": "unsolved_mysteries",
+    "format": "longform",
+    "title": "The Isle au Haut Lighthouse Stranger Who Left No Footprints",
+    "topic": "The 1958 \"Phantom Lighthouse\" of Isle au Haut: The eerie logbook entry of a Maine keeper who recorded a stranger knocking on the iron tower door during a Category 4 hurricane, demanding shelter while speaking in a dead language, before stepping back out into the roaring surf without leaving footprints in the snow.",
+    "published_at": "2027-01-01",
+    "scored": false,
+    "privacy_status": "private",
+    "passed_quality_gate": false,
+    "quality_gate_reasons": [
+      "only 867 words of narration, well under this 600s video's own target of ~1550 words (expected at least 930) - the model undershot the requested length rather than a hard generation failure",
+      "rendered video is only 293s (4.9 min), well under this video's own target of 600s (10 min) (expected at least 360s / 6.0 min) - actual TTS pace ran faster than script-generation's word-count estimate assumed"
+    ],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 279.8,
+        "audio_seconds": 290.4,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 55,
+        "fallback_scenes": 0,
+        "seconds": 160.7,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "NO FOOTPRINTS IN THE SNOW"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence names nothing specific (no person/place/number)"
+      ]
+    },
+    "seed": "Everything you know about the safety of stone lighthouses is wrong. And the reason why centers on a night in 1958 when something walked out of the freezing Atlantic and demanded shelter at a remote Maine light. November of 1958 brought one of the most violent nor'easters in the history of the Maine coast. Head keeper Arthur was alone inside the granite tower of Isle au Haut, battered by relentless hurricane-force winds. The waves were high enough to swamp the boathouse, and the foghorn groaned its mechanical warning into the black void."
   }
 ]
