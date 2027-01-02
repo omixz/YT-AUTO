@@ -6539,5 +6539,42 @@
       ]
     },
     "seed": "Everything you know about the safety of stone lighthouses is wrong. And the reason why centers on a night in 1958 when something walked out of the freezing Atlantic and demanded shelter at a remote Maine light. November of 1958 brought one of the most violent nor'easters in the history of the Maine coast. Head keeper Arthur was alone inside the granite tower of Isle au Haut, battered by relentless hurricane-force winds. The waves were high enough to swamp the boathouse, and the foghorn groaned its mechanical warning into the black void."
+  },
+  {
+    "video_id": "jGxB1i-QOZY",
+    "niche": "world_wars",
+    "format": "shorts",
+    "title": "The Lighthouse Keeper Who Stayed Behind as Nazi Shells Hit in 1940",
+    "topic": "The forgotten midnight vigil of the civilian lighthouse keeper at Pointe de Grave who stayed at his post on June 18, 1940, manually switching on the beacon to guide the final escaping British troopships out of the Gironde estuary while German artillery shells tore through the lantern room.",
+    "published_at": "2027-01-02",
+    "scored": false,
+    "privacy_status": "public",
+    "passed_quality_gate": true,
+    "quality_gate_reasons": [],
+    "render": {
+      "voice": {
+        "requested": "kokoro",
+        "used": "edge-tts",
+        "fell_back": true,
+        "seconds": 27.8,
+        "audio_seconds": 39.5,
+        "fallback_reason": "AttributeError: module 'torch.jit' has no attribute 'script'"
+      },
+      "animation": {
+        "engine": "toon",
+        "scenes": 8,
+        "fallback_scenes": 0,
+        "seconds": 29.5,
+        "workers": 3
+      },
+      "thumbnail": {
+        "style": "toon",
+        "text": "THE MAN WHO REFUSED TO LEAVE"
+      },
+      "tiktok_post_id": null,
+      "hook_warnings": [
+        "first sentence is 22 words (aim for 14 or fewer)"
+      ]
+    }
   }
 ]
