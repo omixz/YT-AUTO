@@ -1,8 +1,8 @@
 {
-  "videos": 147,
+  "videos": 149,
   "overall": {
-    "avg_views": 47.5,
-    "avg_view_pct": 35.2
+    "avg_views": 46.8,
+    "avg_view_pct": 34.7
   },
   "by_niche": {
     "ancient_civilizations": {
@@ -21,9 +21,9 @@
       "videos": 11
     },
     "mythology": {
-      "avg_views": 70.6,
-      "avg_view_pct": 79.5,
-      "videos": 27
+      "avg_views": 68.1,
+      "avg_view_pct": 76.7,
+      "videos": 28
     },
     "science_history": {
       "avg_views": 12.0,
@@ -31,9 +31,9 @@
       "videos": 1
     },
     "unsolved_mysteries": {
-      "avg_views": 33.6,
-      "avg_view_pct": 22.2,
-      "videos": 51
+      "avg_views": 32.9,
+      "avg_view_pct": 21.8,
+      "videos": 52
     },
     "world_wars": {
       "avg_views": 119.6,
@@ -44,13 +44,13 @@
   "by_format": {
     "longform": {
       "avg_views": 5.9,
-      "avg_view_pct": 13.7,
-      "videos": 76
+      "avg_view_pct": 13.5,
+      "videos": 77
     },
     "shorts": {
-      "avg_views": 85.7,
-      "avg_view_pct": 58.4,
-      "videos": 67
+      "avg_views": 84.5,
+      "avg_view_pct": 57.5,
+      "videos": 68
     },
     "teaser": {
       "avg_views": 195.8,
@@ -65,21 +65,21 @@
       "videos": 26
     },
     "toon": {
-      "avg_views": 56.2,
-      "avg_view_pct": 38.3,
-      "videos": 121
+      "avg_views": 55.3,
+      "avg_view_pct": 37.6,
+      "videos": 123
     }
   },
   "by_title_has_year": {
     "no_year": {
-      "avg_views": 51.5,
-      "avg_view_pct": 37.7,
-      "videos": 91
+      "avg_views": 51.0,
+      "avg_view_pct": 37.3,
+      "videos": 92
     },
     "year": {
-      "avg_views": 40.9,
-      "avg_view_pct": 31.0,
-      "videos": 56
+      "avg_views": 40.2,
+      "avg_view_pct": 30.5,
+      "videos": 57
     }
   },
   "by_title_is_question": {
@@ -89,21 +89,21 @@
       "videos": 4
     },
     "statement": {
-      "avg_views": 47.8,
-      "avg_view_pct": 35.4,
-      "videos": 143
+      "avg_views": 47.2,
+      "avg_view_pct": 34.9,
+      "videos": 145
     }
   },
   "by_title_length": {
     "51-70": {
-      "avg_views": 49.9,
-      "avg_view_pct": 36.6,
-      "videos": 110
+      "avg_views": 49.5,
+      "avg_view_pct": 36.3,
+      "videos": 111
     },
     "<=50": {
-      "avg_views": 41.8,
-      "avg_view_pct": 24.0,
-      "videos": 22
+      "avg_views": 40.0,
+      "avg_view_pct": 22.9,
+      "videos": 23
     },
     ">70": {
       "avg_views": 38.0,
